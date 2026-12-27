@@ -18,6 +18,8 @@ const errors = [];
 page.on('pageerror', error => errors.push(error.message));
 page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
 page.on('requestfailed', request => errors.push(request.url() + ': ' + request.failure()?.errorText));
+page.on('response', response => { if(response.status()>=400)errors.push(response.status()+' '+response.url()); });
+async function poll(predicate, timeout, label) { const until=Date.now()+timeout; while(Date.now()<until){if(await predicate())return; await page.waitForTimeout(100);} throw Error('Timeout: '+label); }
 const base = process.env.HARBOR_URL || 'http://localhost:5173/web/';
 const read = () => page.evaluate(async () => {
   const {state} = await import('/web/main.js');
@@ -32,7 +34,7 @@ const setPosition = (x,z,heading) => page.evaluate(async ({x,z,heading})=>{
 }, {x,z,heading});
 try {
   await page.goto(base, {waitUntil:'domcontentloaded'});
-  await page.waitForFunction(async () => (await import('/web/main.js')).state.ready, null, {timeout:90000});
+  await page.waitForFunction(() => !document.getElementById('btn-reset').disabled, null, {timeout:90000});
   await page.locator('#game').focus();
   let s = await read(); assert.equal(s.obstacles.length,5);
   assert.ok(s.hullRadius>1.9 && s.hullRadius<2.8);
@@ -55,7 +57,7 @@ try {
   for(const c of cases){
     await setPosition(c.x,c.z,c.h);
     await page.keyboard.down('w');
-    await page.waitForFunction(async name => (await import('/web/main.js')).state.lastHit===name,c.name,{timeout:25000});
+    await poll(() => read().then(v => v.lastHit === c.name), 25000, c.name);
     await page.keyboard.up('w');
     const stopped=await read();
     const safe=await page.evaluate(async()=>{const {state}=await import('/web/main.js');const {sweptHit}=await import('/web/physics.mjs');return !sweptHit(state.boat.position,state.boat.position,state.hullRadius,state.obstacles);});
@@ -68,7 +70,10 @@ try {
   // Mute toggle persistence and gesture-triggered audio initialization.
   const mute=page.locator('#btn-mute');
   await mute.click();assert.equal(await mute.getAttribute('aria-pressed'),'true');
+  assert.equal(await page.evaluate(() => localStorage.getItem('astra-harbor.muted.v1')), 'true');
+  await poll(()=>page.evaluate(async()=>{const {audio}=await import('/web/main.js');return audio.context?.state==='running' && audio.master.gain.value<0.01;}),5000,'muted Web Audio graph');
   await mute.click();assert.equal(await mute.getAttribute('aria-pressed'),'false');
+  await poll(()=>page.evaluate(async()=>{const {audio}=await import('/web/main.js');return audio.master.gain.value>0.4;}),5000,'unmuted Web Audio graph');
   // Position on open water near spawn, accelerate and verify actual wake mesh.
   await page.locator('#game').focus();
   await page.keyboard.down('s');await page.waitForTimeout(1600);await page.keyboard.up('s');
@@ -85,11 +90,11 @@ try {
       throw Error('No free pickup approach');
     },i);
     await setPosition(home.x,home.z,0);
-    await page.waitForFunction(async()=>!!(await import('/web/main.js')).state.carrying);
+    await poll(() => read().then(v => v.carrying), 10000, 'pickup');
     assert.ok((await read()).cargoVisible);
     const dock=await page.evaluate(async()=>{const {state}=await import('/web/main.js');return {x:state.dock.x+1.5,z:state.dock.z};});
     await setPosition(dock.x,dock.z,0);
-    await page.waitForFunction(async n=>(await import('/web/main.js')).state.delivered===n,i+1);
+    await poll(() => read().then(v => v.delivered===i+1), 10000, 'delivery');
     assert.equal((await read()).cargoVisible,false);
     console.log('Crate',i+1,'picked up and delivered');
   }
@@ -102,8 +107,8 @@ try {
   await page.locator('#btn-again').click();
   assert.equal(await page.locator('#win-panel').isVisible(),false);
   s=await read();assert.equal(s.delivered,0);assert.equal(s.won,false);
-  await page.reload();await page.waitForFunction(async()=> (await import('/web/main.js')).state.ready);
+  await page.reload();await page.waitForFunction(() => !document.getElementById('btn-reset').disabled, null, {timeout:90000});
   assert.equal((await read()).bestTime,Number(stored));
   assert.deepEqual(errors,[],'Browser console/request errors');
   console.log('PASS: pickup/delivery, wake, mute, best time, Sail Again, reload; zero console or request errors.');
-} finally { await browser.close(); }
+} catch(error){ console.error('BROWSER ERRORS', errors); try{ console.error('BANNER', await page.locator('#banner').innerText()); }catch{}; throw error; } finally { await browser.close(); }

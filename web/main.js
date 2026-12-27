@@ -452,4 +452,4 @@ loadAssets().catch((err) => {
 tick();
 
 // Exports let automated browser checks inspect the same state the live game uses.
-export { state, resetGame };
+export { state, resetGame, audio };
