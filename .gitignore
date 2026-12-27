@@ -5,3 +5,6 @@ __pycache__/
 .DS_Store
 *.blend1
 *.blend2
+
+# Local playtest evidence
+/harbor-win-test.png
