@@ -12,3 +12,25 @@ html, body { width: 100%; height: 100%; overflow: hidden; background: #0b1626; f
 .controls { position: absolute; bottom: 18px; right: 22px; display: flex; gap: 8px; pointer-events: auto; }
 button { background: rgba(19, 36, 61, 0.85); color: #ffe4b5; border: 1px solid rgba(255, 212, 138, 0.38); border-radius: 8px; padding: 8px 14px; font-size: 0.85rem; cursor: pointer; }
 button:hover { background: rgba(35, 62, 102, 0.95); }
+button:focus-visible, #game:focus-visible { outline: 2px solid #a5f2db; outline-offset: 4px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.win-overlay[hidden], .new-best[hidden] { display: none; }
+.win-overlay { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: 20px; background: rgba(8, 16, 28, 0.68); backdrop-filter: blur(7px); }
+.win-card { width: min(100%, 430px); text-align: center; padding: 35px; border: 1px solid rgba(255,212,138,0.5); border-radius: 22px; background: linear-gradient(155deg,#152d43,#0d1b2e); box-shadow: 0 22px 80px rgba(0, 0, 0, .45); }
+.win-kicker { color: #a5f2db; letter-spacing: .18em; font-size: .75rem; font-weight: 800; }
+.win-card h2 { color: #ffd48a; font-size: clamp(2rem, 9vw, 3.2rem); margin: 8px 0; }
+.win-times { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 24px 0 16px; }
+.win-times div { background: rgba(0, 0, 0, .22); padding: 15px 8px; border-radius: 12px; }
+.win-times span { display: block; font-size: .75rem; opacity: .8; text-transform: uppercase; }
+.win-times strong { display: block; color: #ffe4b5; font-variant-numeric: tabular-nums; font-size: 1.5rem; }
+.new-best { color: #a5f2db; font-size: .85rem; font-weight: 700; margin: 0 0 16px; }
+#btn-again { width: 100%; font-size: 1rem; font-weight: 750; padding: 13px; background: #ffd48a; color: #152238; }
+@media (max-width: 760px) {
+  #hud { padding: 12px; }
+  .stats { position: static; gap: 6px; align-self: flex-start; margin-top: 8px; }
+  .brand p { max-width: 320px; font-size: .72rem; }
+  .pill { min-width: 72px; padding: 6px 9px; }
+  .banner { text-align: center; font-size: .77rem; margin-top: auto; margin-bottom: 53px; border-radius: 12px; }
+  .controls { bottom: 12px; right: 12px; gap: 5px; }
+  .controls button { padding: 8px; font-size: .75rem; }
+}

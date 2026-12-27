@@ -13,6 +13,7 @@
       }
     }
   </script>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
 </head>
 <body>
   <div id="hud">
@@ -25,13 +26,27 @@
       <div class="pill"><span class="label">Cargo</span><span id="cargo">Empty</span></div>
       <div class="pill"><span class="label">Time</span><span id="timer">00:00</span></div>
     </div>
-    <div id="banner" class="banner">Steer with WASD / Arrow keys. Collect glowing crates and deliver to the pier!</div>
+    <div id="banner" class="banner" role="status" aria-live="polite">Steer with WASD / Arrow keys. Collect glowing crates and deliver to the pier!</div>
     <div class="controls">
       <button id="btn-cam">Camera: Follow</button>
-      <button id="btn-reset">Reset</button>
+      <button id="btn-mute" aria-pressed="false">Sound: On</button>
+      <button id="btn-reset" disabled>Reset</button>
     </div>
   </div>
-  <canvas id="game"></canvas>
+  <canvas id="game" tabindex="0" aria-label="Astra Harbor game. Use WASD or arrow keys to steer."></canvas>
+  <section id="win-panel" class="win-overlay" role="dialog" aria-modal="true" aria-labelledby="win-title" hidden>
+    <div class="win-card">
+      <p class="win-kicker">DELIVERY COMPLETE</p>
+      <h2 id="win-title">Safe harbor!</h2>
+      <p>All three cargo crates are home.</p>
+      <div class="win-times">
+        <div><span>Final time</span><strong id="win-time">00:00.00</strong></div>
+        <div><span>Best time</span><strong id="best-time">00:00.00</strong></div>
+      </div>
+      <p id="new-best" class="new-best" hidden>New harbor record</p>
+      <button id="btn-again">Sail Again</button>
+    </div>
+  </section>
   <script type="module" src="./main.js"></script>
 </body>
 </html>
