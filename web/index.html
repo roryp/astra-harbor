@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astra Harbor — 3D Lighthouse Delivery</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.172.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.172.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">
+      <h1>ASTRA HARBOR</h1>
+      <p>Blender assets by <code>gpt-6.3-astra</code> persistent reasoning</p>
+    </div>
+    <div class="stats">
+      <div class="pill"><span class="label">Delivered</span><span id="score">0 / 3</span></div>
+      <div class="pill"><span class="label">Cargo</span><span id="cargo">Empty</span></div>
+      <div class="pill"><span class="label">Time</span><span id="timer">00:00</span></div>
+    </div>
+    <div id="banner" class="banner">Steer with WASD / Arrow keys. Collect glowing crates and deliver to the pier!</div>
+    <div class="controls">
+      <button id="btn-cam">Camera: Follow</button>
+      <button id="btn-reset">Reset</button>
+    </div>
+  </div>
+  <canvas id="game"></canvas>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

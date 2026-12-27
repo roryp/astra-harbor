@@ -1,0 +1,936 @@
+{
+  "id": "resp_006ab263c03c32dc006b30f5b08f9087d187ff83253ff57f91",
+  "object": "response",
+  "created_at": 1798370736,
+  "status": "completed",
+  "access_programs": {
+    "cyber": "standard"
+  },
+  "background": true,
+  "completed_at": 1798371607,
+  "content_filters": [
+    {
+      "blocked": false,
+      "source_type": "prompt",
+      "content_filter_raw": [],
+      "content_filter_results": {
+        "hate": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "sexual": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "violence": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "self_harm": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "jailbreak": {
+          "detected": false,
+          "filtered": false
+        }
+      },
+      "content_filter_offsets": {
+        "start_offset": 0,
+        "end_offset": 9693,
+        "check_offset": 0
+      }
+    },
+    {
+      "blocked": false,
+      "source_type": "completion",
+      "content_filter_raw": [],
+      "content_filter_results": {
+        "protected_material_code": {
+          "detected": false,
+          "filtered": false
+        },
+        "protected_material_text": {
+          "detected": false,
+          "filtered": false
+        },
+        "hate": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "sexual": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "violence": {
+          "filtered": false,
+          "severity": "safe"
+        },
+        "self_harm": {
+          "filtered": false,
+          "severity": "safe"
+        }
+      },
+      "content_filter_offsets": {
+        "start_offset": 0,
+        "end_offset": 166799,
+        "check_offset": 0
+      }
+    }
+  ],
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-6.3-astra",
+  "moderation": null,
+  "output": [
+    {
+      "id": "rd_006ab263c03c32dc006b30f5b3727887d1ae28d1afff0cda44",
+      "type": "reasoning_deadline",
+      "deadline": "2026-12-27T11:41:33Z",
+      "reason": "activated"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5b3a29087d19e5d150ce5c199d6",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:25:39.634944Z"
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5b50ec887d1b9445a14c25a6ef3",
+      "type": "clock_call",
+      "call_id": "call_QgoqVbIv5wkTJJ9YvPIvgFzE"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5b50f4487d18d1430a7d385b71f",
+      "type": "clock_call_output",
+      "call_id": "call_QgoqVbIv5wkTJJ9YvPIvgFzE",
+      "output": "2026-12-27T11:25:41.059577Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5b50fcc87d1b97e770ff12d5278",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:25:41.061651Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5b617d087d1afed6f9af801241f",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5bf894487d19c9608ec02268f4a",
+      "type": "clock_call",
+      "call_id": "call_H3FNPH7p0KOV6ZwuJSpMfxTh"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5bf8a9087d1baea3527ee81bf8d",
+      "type": "clock_call_output",
+      "call_id": "call_H3FNPH7p0KOV6ZwuJSpMfxTh",
+      "output": "2026-12-27T11:25:51.541209Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5bf8af487d1bbe733f4fba88976",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:25:51.542769Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5c128b087d19d6ad4213457a0b4",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5d3630487d1b0987d964aa865cf",
+      "type": "clock_call",
+      "call_id": "call_c3xZE8v8kztnmijKXPw3JHHZ"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5d3655087d1b238de9a7a1f2de3",
+      "type": "clock_call_output",
+      "call_id": "call_c3xZE8v8kztnmijKXPw3JHHZ",
+      "output": "2026-12-27T11:26:11.395745Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5d365b087d1ab558f4ad0ab1496",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:26:11.397213Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5d47b8487d1aaa4a20c934b6f6c",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5e08cdc87d181d759fbc56f5b6b",
+      "type": "clock_call",
+      "call_id": "call_Tj8UgP9ggSBuovcR49BDRR4t"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5e08ed887d1885781736a18f982",
+      "type": "clock_call_output",
+      "call_id": "call_Tj8UgP9ggSBuovcR49BDRR4t",
+      "output": "2026-12-27T11:26:24.557931Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5e08f3c87d18ceed9a1cea96191",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:26:24.559499Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5e1f3dc87d18d934c10f4c123a8",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5ebaa6487d1a82fe3449cf742ca",
+      "type": "clock_call",
+      "call_id": "call_J2fWOGAPEMy6ZJOlnWQSspWE"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5ebac0887d1a1fd8fd931973d2f",
+      "type": "clock_call_output",
+      "call_id": "call_J2fWOGAPEMy6ZJOlnWQSspWE",
+      "output": "2026-12-27T11:26:35.671996Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5ebac7487d18c11c5d209f8d340",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:26:35.673616Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5edb3e487d1a60ca6ab423962bb",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f5fc678c87d18a1b12bcb4f86134",
+      "type": "clock_call",
+      "call_id": "call_9zpvoUEURT2vf9MqAA7vgRqX"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f5fc695887d18fd906a9e45c03c3",
+      "type": "clock_call_output",
+      "call_id": "call_9zpvoUEURT2vf9MqAA7vgRqX",
+      "output": "2026-12-27T11:26:52.411481Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f5fc69c887d1abfc304565415a19",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:26:52.413155Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f5fd91b487d181c5570b3838111a",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f60ccffc87d1ba33c7c6635383a8",
+      "type": "clock_call",
+      "call_id": "call_3w2FdlwXDUMGhVATKfaia1Fx"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f60cd1d487d186db58118aa589c5",
+      "type": "clock_call_output",
+      "call_id": "call_3w2FdlwXDUMGhVATKfaia1Fx",
+      "output": "2026-12-27T11:27:08.819596Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f60cd23c87d19bde8b3095c85d3a",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:27:08.821192Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f60e524887d1a2c96a399c5cc5fe",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f615affc87d18958e0126f168c32",
+      "type": "clock_call",
+      "call_id": "call_uYPYdx2Ok7l62XEKK8ht69Pb"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f615b1e887d194dbeda302e178da",
+      "type": "clock_call_output",
+      "call_id": "call_uYPYdx2Ok7l62XEKK8ht69Pb",
+      "output": "2026-12-27T11:27:17.694894Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f615b25c87d1823fe1e52ddc7134",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:27:17.696672Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f616ce0087d1a6f886a5ad4de44a",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f627e15c87d18b9ca2d0d96fc7f5",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f639b41087d19c522dcd6a66ef96",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f63d005887d1a109acff6e4746b3",
+      "type": "clock_call",
+      "call_id": "call_uO7wkEdVdaMiORGEEbcvlZ1W"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f63d022c87d18545ed6bb0fa3715",
+      "type": "clock_call_output",
+      "call_id": "call_uO7wkEdVdaMiORGEEbcvlZ1W",
+      "output": "2026-12-27T11:27:57.008469Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f63d02ac87d1ab6b4df952a4fe66",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:27:57.010406Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f63e05b887d1ad27edae5366831a",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f63f975c87d1b7a378551d43de30",
+      "type": "clock_call",
+      "call_id": "call_COZAtUARG0pDLiQvOLMvpFsx"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f63f992c87d189e0ff27b4894a80",
+      "type": "clock_call_output",
+      "call_id": "call_COZAtUARG0pDLiQvOLMvpFsx",
+      "output": "2026-12-27T11:27:59.598297Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f63f99cc87d1abd1711b49092c6e",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:27:59.600745Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f640764887d1bcbe04b181bbc80d",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f64d4d6487d1bbacf2706dd681a7",
+      "type": "clock_call",
+      "call_id": "call_lccB37ta6r1eYx3wJEsoWTZc"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f64d4f4087d1a9908a1c30faa4de",
+      "type": "clock_call_output",
+      "call_id": "call_lccB37ta6r1eYx3wJEsoWTZc",
+      "output": "2026-12-27T11:28:13.309527Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f64d4fec87d18fcd8ed31e6de777",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:28:13.312162Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f64e868c87d18fcf6ddbb71af969",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f65cd39887d1a0ed3c401c80266d",
+      "type": "clock_call",
+      "call_id": "call_GDST5FvPb9w5jWQCFqhdiAtf"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f65cd58887d1bea56bdd0a482cae",
+      "type": "clock_call_output",
+      "call_id": "call_GDST5FvPb9w5jWQCFqhdiAtf",
+      "output": "2026-12-27T11:28:28.834092Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f65cd5f887d19323996eb98e58f4",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:28:28.835806Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f65e0a9487d18d5bf9bb98de09fa",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f66c996087d19ca4cdacc6738f81",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f6756e0887d1801b0f6837b26ef7",
+      "type": "clock_call",
+      "call_id": "call_wXjxfXZqEK6se6hPT8D7f1bp"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f6756f8c87d19bcafd0e4f5610de",
+      "type": "clock_call_output",
+      "call_id": "call_wXjxfXZqEK6se6hPT8D7f1bp",
+      "output": "2026-12-27T11:28:53.435678Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f675700087d19d8dffbd165e7c0d",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:28:53.437486Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f676685087d19731747d8045eb4b",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f677948087d1a8eeca136a5e44bf",
+      "type": "clock_call",
+      "call_id": "call_xq7rKqqmI2XWy2gPOrjsCEsS"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f677960c87d1b26409f081445fda",
+      "type": "clock_call_output",
+      "call_id": "call_xq7rKqqmI2XWy2gPOrjsCEsS",
+      "output": "2026-12-27T11:28:55.586071Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f677969487d189c734e85078aa8c",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:28:55.588145Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6790b8887d1845b9ee255110d7f",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f68a2c5087d1ab836a08e9830d96",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f68b7e2c87d1a4448d04ad7fb23f",
+      "type": "clock_call",
+      "call_id": "call_5OeI5MouljxaeYwmTwhyFjcq"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f68b801887d1b013da73d09bc4a8",
+      "type": "clock_call_output",
+      "call_id": "call_5OeI5MouljxaeYwmTwhyFjcq",
+      "output": "2026-12-27T11:29:15.500336Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f68b80a087d1b8070f0e2a9d05d7",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:29:15.502414Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f68c720887d1b91ed281d963e3b4",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f69a8ac487d1af527d73d7e88db7",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f69ca13487d18e2df53490215ac1",
+      "type": "clock_call",
+      "call_id": "call_rGzfRRfDkfAzYYTvV8WJuG7F"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f69ca35087d18e0baae0a30934ae",
+      "type": "clock_call_output",
+      "call_id": "call_rGzfRRfDkfAzYYTvV8WJuG7F",
+      "output": "2026-12-27T11:29:32.63791Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f69ca3c887d1a3fb0f32524fd791",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:29:32.639769Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f69e184c87d1b367c9b47db25648",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f6a024c487d1b8d2009e1f7b91ea",
+      "type": "clock_call",
+      "call_id": "call_6mJxINxcGJWWeYKxzg9sjKld"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f6a026c887d1aa227afa03572ee1",
+      "type": "clock_call_output",
+      "call_id": "call_6mJxINxcGJWWeYKxzg9sjKld",
+      "output": "2026-12-27T11:29:36.151461Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f6a0275c87d182a5426ad899eb14",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:29:36.153708Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6a1c20487d1a4b443b9d0ff6e3c",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6adf6cc87d186fa6741df940c9a",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6bc9e8887d1aff9cdaf7a84b7f7",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f6c17d6c87d1945ea7e9d8240787",
+      "type": "clock_call",
+      "call_id": "call_nHoQdzpX32ZpfGDIjpTk6x2b"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f6c17f2c87d1b8493e48c33a692b",
+      "type": "clock_call_output",
+      "call_id": "call_nHoQdzpX32ZpfGDIjpTk6x2b",
+      "output": "2026-12-27T11:30:09.496745Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f6c17fb887d1924f450c3c240345",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:30:09.49889Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6c2828087d182d863728f0cdeb1",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f6c70bc887d19108002dd3e8a7ee",
+      "type": "clock_call",
+      "call_id": "call_KsNJGBq2UD4f9PiCZynLOFHj"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f6c70dc487d18d5f6b860abd1c72",
+      "type": "clock_call_output",
+      "call_id": "call_KsNJGBq2UD4f9PiCZynLOFHj",
+      "output": "2026-12-27T11:30:15.053717Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f6c70e6887d19b7cd255a2e9376c",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:30:15.056235Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6c80f3c87d191e427823061ba6f",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6d5402887d195ceaf9760ffec57",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f6d934dc87d18117c955c208b842",
+      "type": "clock_call",
+      "call_id": "call_2IYq5CIiXgo8hzIi342v1eGG"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f6d936e087d1ad52c82a401da387",
+      "type": "clock_call_output",
+      "call_id": "call_2IYq5CIiXgo8hzIi342v1eGG",
+      "output": "2026-12-27T11:30:33.214343Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f6d9376087d1ba51cd6d61e00dc2",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:30:33.216273Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6da3b8087d1a91b37218b53bef2",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6e747b487d1892e9c1f4abd6d90",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f6f59e9087d1b628ee005745c60c",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f702f09087d185adb356d0490d2b",
+      "type": "clock_call",
+      "call_id": "call_KPjDRQyKqCaIyliOnWIY78V0"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f702f1dc87d1bd90f9b8f9b3b8a2",
+      "type": "clock_call_output",
+      "call_id": "call_KPjDRQyKqCaIyliOnWIY78V0",
+      "output": "2026-12-27T11:31:14.944721Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f702f26087d1ba269dec11cda869",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:31:14.94675Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f703f31487d1932d675b57d26d14",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f70a43f887d1ac656951cf5e6dbf",
+      "type": "clock_call",
+      "call_id": "call_1gP89IMhM2tRagKVr6UUIrke"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f70a454487d1867d424acaa026af",
+      "type": "clock_call_output",
+      "call_id": "call_1gP89IMhM2tRagKVr6UUIrke",
+      "output": "2026-12-27T11:31:22.27053Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f70a45d487d18fd3cca9fa0350c5",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:31:22.272763Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f70b55f487d1b37e8e89791a582e",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f7196fec87d1895cb51699c6fe76",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f72288d887d19aa0183581268b2b",
+      "type": "clock_call",
+      "call_id": "call_Hkh4JAn6CXrSS7hzqjvn80SX"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f7228a2087d1a88ac947c933487a",
+      "type": "clock_call_output",
+      "call_id": "call_Hkh4JAn6CXrSS7hzqjvn80SX",
+      "output": "2026-12-27T11:31:46.539541Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f7228ac487d1846c900dd69fd1f7",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:31:46.542005Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f723b82c87d1b9085fcf84ca414d",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f731f5ac87d1b662e69092bac93c",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f73f187487d1a4c11cb050bb30c4",
+      "type": "clock_call",
+      "call_id": "call_Lrq99qToSb3k2Eto6Uqi0i5g"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f73f19b087d190e815e05c144c3f",
+      "type": "clock_call_output",
+      "call_id": "call_Lrq99qToSb3k2Eto6Uqi0i5g",
+      "output": "2026-12-27T11:32:15.100309Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f73f1a4887d1a64afc6ba881cc28",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:32:15.102624Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f740365087d1bed7ac01f27737b8",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f74cf8d887d18f911734b15819c0",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f75463e087d18cc5a06e19560c2a",
+      "type": "clock_call",
+      "call_id": "call_qMZVh45Wgg0pDmsaY1r64Iqc"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f754652887d18955834fd1bc6c19",
+      "type": "clock_call_output",
+      "call_id": "call_qMZVh45Wgg0pDmsaY1r64Iqc",
+      "output": "2026-12-27T11:32:36.395132Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f75465c487d1be6d586454429b3c",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:32:36.397514Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f755c38887d19ecad60e438e7f9a",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f76121fc87d19cc168a3297df108",
+      "type": "clock_call",
+      "call_id": "call_4n3jttPQGUU1YEG1iPQzyFYJ"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f761232c87d19091c7db8f92fdf7",
+      "type": "clock_call_output",
+      "call_id": "call_4n3jttPQGUU1YEG1iPQzyFYJ",
+      "output": "2026-12-27T11:32:49.137342Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f76123b887d19b0adc1f0319ebb6",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:32:49.139519Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f762da5487d1a427b6f9811153ca",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f76e51b487d1af7d9abf7554f5ac",
+      "type": "clock_call",
+      "call_id": "call_Nvhr7MB9JqELwFngMghITWJH"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f76e52f087d1baecde0f98b0d999",
+      "type": "clock_call_output",
+      "call_id": "call_Nvhr7MB9JqELwFngMghITWJH",
+      "output": "2026-12-27T11:33:02.323939Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f76e538487d1bea8714ef500c294",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:33:02.326203Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f77045e487d1b70c511f1b24dac6",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f779a8a487d1bcaf7866f1c8dbe7",
+      "type": "clock_call",
+      "call_id": "call_mKJEb06XFMwBqYN77eF6gqkO"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f779aa2487d1b7d18062032d92bf",
+      "type": "clock_call_output",
+      "call_id": "call_mKJEb06XFMwBqYN77eF6gqkO",
+      "output": "2026-12-27T11:33:13.664576Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f779aad487d1a0015947a42f26ce",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:33:13.667279Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f77ac7c487d1865b34192a7ddf45",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f781c44087d187bb6afa98281ebf",
+      "type": "clock_call",
+      "call_id": "call_J4UpDhMs8bQ1eH8MdMi7Qa61"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f781c5b087d1ae1537c1ef634f3b",
+      "type": "clock_call_output",
+      "call_id": "call_J4UpDhMs8bQ1eH8MdMi7Qa61",
+      "output": "2026-12-27T11:33:21.7722Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f781c66487d1869990fa8513cce6",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:33:21.774943Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f783d80887d18d5e55ebb7b4f32f",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f78471fc87d1bce4418eda003dbc",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "cc_006ab263c03c32dc006b30f787e78087d18808bed955847238",
+      "type": "clock_call",
+      "call_id": "call_W0hpEzjccZugOaDG0x5fmaSN"
+    },
+    {
+      "id": "cco_006ab263c03c32dc006b30f787e9d887d19ca55faa9eecbbd0",
+      "type": "clock_call_output",
+      "call_id": "call_W0hpEzjccZugOaDG0x5fmaSN",
+      "output": "2026-12-27T11:33:27.913427Z"
+    },
+    {
+      "id": "ctr_006ab263c03c32dc006b30f787ea7887d1ae93fe9e0bc153ab",
+      "type": "current_time_reminder",
+      "current_time": "2026-12-27T11:33:27.915866Z"
+    },
+    {
+      "id": "rs_006ab263c03c32dc006b30f78984fc87d1b105dcbfecdeeb05",
+      "type": "reasoning",
+      "content": [],
+      "summary": []
+    },
+    {
+      "id": "msg_006ab263c03c32dc006b30f789ae1c87d183ddce30e9a74c98",
+      "type": "message",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "logprobs": [],
+          "text": "Astra Harbor uses a warm, hand-crafted maritime palette, faceted coastal geology, layered timber detailing, and a shared meter-scale coordinate system. The scripts retain procedural materials in the `.blend` files while temporarily substituting compatible PBR base colors for GLB export, since glTF cannot directly encode Blender procedural shader graphs. The boat also receives an export-only heading correction because Blender\u2019s standard Y-up conversion maps Blender `-Y` to glTF `+Z`, rather than `-Z`. Run the three builders before the renderer. I\u2019ve checked the geometry, coordinate conventions, and API usage statically, but cannot execute Blender in this environment, so runtime validation on your installed Blender build remains necessary.\n\n=== FILE: blender/scripts/build_island_harbor.py ===\n```python\n\"\"\"Build Astra Harbor's island, lighthouse, harbor and gameplay markers.\n\nRun:\n    blender -b --python blender/scripts/build_island_harbor.py\n\"\"\"\n\nfrom pathlib import Path\nfrom math import sin, cos, pi, tau, atan, atan2, sqrt, hypot\nimport random\n\nimport bpy\nimport bmesh\nfrom mathutils import Vector, Matrix, Euler\n\n\nROOT = Path(__file__).resolve().parents[2]\nBLEND = ROOT / \"blend\"\nEXPORT = ROOT / \"exports\"\n\nfor directory in (BLEND, EXPORT):\n    directory.mkdir(parents=True, exist_ok=True)\n\nbpy.ops.wm.read_factory_settings(use_empty=True)\n\nscene = bpy.context.scene or bpy.data.scenes.new(\"Astra Harbor\")\nif bpy.context.window:\n    bpy.context.window.scene = scene\n\nscene.name = \"Astra Harbor - Island\"\nscene.world = scene.world or bpy.data.worlds.new(\"Harbor World\")\nscene.unit_settings.system = 'METRIC'\nscene.unit_settings.scale_length = 1.0\nscene.render.fps = 24\nscene.frame_start = 1\nscene.frame_end = 121\n\nrng = random.Random(731904)\n\ncollections = {}\n\nfor name in (\n    \"Terrain\", \"Lighthouse\", \"Pier\", \"Cottages\",\n    \"Foliage\", \"Ocean\", \"Markers\"\n):\n    collection = bpy.data.collections.new(name)\n    scene.collection.children.link(collection)\n    collections[name] = collection\n\nC = collections[\"Terrain\"]\nP = None\n\n# Static geometry is batched by collection, parent and material.\n# This keeps the exported island's draw-call count manageable.\nbatches = {}\nprocedural_links = []\n\n\n# ---------------------------------------------------------------------------\n# Materials\n# ---------------------------------------------------------------------------\n\ndef linear_rgba(hex_color, alpha=1.0):\n    h = hex_color.lstrip(\"#\")\n\n    def convert(v):\n        v /= 255.0\n        return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4\n\n    return tuple(convert(int(h[i:i + 2], 16)) for i in (0, 2, 4)) + (alpha,)\n\n\ndef set_bsdf_input(bsdf, name, value):\n    if name in bsdf.inputs:\n        bsdf.inputs[name].default_value = value\n\n\ndef material(name, color, roughness=0.66, metallic=0.0,\n             noise=0.0, strength=0.0, alpha=1.0, grain=None):\n    mat = bpy.data.materials.new(name)\n    mat.use_nodes = True\n\n    rgba = linear_rgba(color, alpha)\n    mat.diffuse_color = rgba\n\n    tree = mat.node_tree\n    nodes = tree.nodes\n    links = tree.links\n\n    bsdf = nodes.get(\"Principled BSDF\")\n    if bsdf is None:\n        bsdf = nodes.new(\"ShaderNodeBsdfPrincipled\")\n        out = nodes.get(\"Material Output\") or nodes.new(\"ShaderNodeOutputMaterial\")\n        links.new(bsdf.outputs[\"BSDF\"], out.inputs[\"Surface\"])\n\n    set_bsdf_input(bsdf, \"Base Color\", rgba)\n    set_bsdf_input(bsdf, \"Roughness\", roughness)\n    set_bsdf_input(bsdf, \"Metallic\", metallic)\n    set_bsdf_input(bsdf, \"Alpha\", alpha)\n    set_bsdf_input(bsdf, \"IOR\", 1.46)\n    set_bsdf_input(bsdf, \"Specular IOR Level\", 0.38)\n\n    if strength:\n        set_bsdf_input(bsdf, \"Emission Color\", rgba)\n        set_bsdf_input(bsdf, \"Emission Strength\", strength)\n\n    if alpha < 1.0 and hasattr(mat, \"surface_render_method\"):\n        mat.surface_render_method = 'DITHERED'\n\n    if noise > 0.0:\n        coord = nodes.new(\"ShaderNodeTexCoord\")\n        coord.location = (-850, 20)\n        socket = coord.outputs[\"Object\"]\n\n        if grain:\n            scale = nodes.new(\"ShaderNodeVectorMath\")\n            scale.operation = 'MULTIPLY'\n            scale.inputs[1].default_value = grain\n            scale.location = (-650, 20)\n            links.new(socket, scale.inputs[0])\n            socket = scale.outputs[0]\n\n        tex = nodes.new(\"ShaderNodeTexNoise\")\n        tex.location = (-450, 20)\n        tex.inputs[\"Scale\"].default_value = noise\n        tex.inputs[\"Detail\"].default_value = 3.2\n        tex.inputs[\"Roughness\"].default_value = 0.62\n        links.new(socket, tex.inputs[\"Vector\"])\n\n        mix = nodes.new(\"ShaderNodeMix\")\n        mix.data_type = 'RGBA'\n        mix.location = (-190, 90)\n\n        mix.inputs[6].default_value = tuple(v * 0.62 for v in rgba[:3]) + (1.0,)\n        mix.inputs[7].default_value = tuple(\n            min(1.0, v * 1.38) for v in rgba[:3]\n        ) + (1.0,)\n\n        links.new(tex.outputs[\"Fac\"], mix.inputs[0])\n        links.new(mix.outputs[2], bsdf.inputs[\"Base Color\"])\n        procedural_links.append((tree, mix.outputs[2], bsdf.inputs[\"Base Color\"]))\n\n    return mat\n\n\nrock = material(\"Granite - blue shadow\", \"485969\", 0.90, noise=3.7)\nrock2 = material(\"Granite - salt grey\", \"76858A\", 0.88, noise=4.2)\nrock3 = material(\"Granite - sun faces\", \"A0A397\", 0.86, noise=5.1)\nbasalt = material(\"Basalt footings\", \"344550\", 0.91, noise=5.0)\ngrass = material(\"Sea grass\", \"719653\", 0.89, noise=2.4)\ngrass_light = material(\"Lime grass\", \"93AE5D\", 0.90, noise=3.4)\nsand = material(\"Shell sand\", \"E6C290\", 0.93, noise=6.5)\npath_stone = material(\"Old limestone\", \"B6AE91\", 0.82, noise=6.0)\n\nwood = material(\"Weathered oak\", \"855539\", 0.76, noise=3.0,\n                grain=(0.65, 4.0, 4.0))\nwood_light = material(\"Sunlit oak\", \"B77C48\", 0.72, noise=3.5,\n                      grain=(0.55, 4.5, 4.0))\nwood_dark = material(\"Tarred timber\", \"49342C\", 0.81, noise=4.1)\nwood_gold = material(\"Honey boards\", \"CA9156\", 0.73, noise=3.1)\nrope = material(\"Hemp rope\", \"D0AC73\", 0.89, noise=8.0)\n\niron = material(\"Blackened iron\", \"26333A\", 0.39, 0.77, noise=6.0)\nbrass = material(\"Brushed brass\", \"D69A40\", 0.29, 0.82, noise=4.1)\ncopper = material(\"Verdigris copper\", \"418B82\", 0.38, 0.66, noise=3.8)\ncopper_dark = material(\"Dark copper seams\", \"265D5D\", 0.43, 0.65)\nwhite = material(\"Lighthouse limewash\", \"F0E6CE\", 0.77, noise=5.2)\nred = material(\"Lighthouse vermilion\", \"B93830\", 0.65, noise=5.1)\nred_dark = material(\"Red masonry joints\", \"94352C\", 0.80)\njoint = material(\"Limestone joints\", \"C8C0AA\", 0.82)\n\nplaster = material(\"Warm cottage stucco\", \"E2C599\", 0.83, noise=5.3)\nplaster2 = material(\"Pale cottage stucco\", \"E9DCC2\", 0.85, noise=5.1)\nplaster3 = material(\"Seafoam cottage stucco\", \"ADC8B4\", 0.84, noise=5.0)\ntile = material(\"Terracotta roof\", \"B94F35\", 0.76, noise=6.0)\ntile2 = material(\"Burnished clay roof\", \"D06C40\", 0.77, noise=5.5)\nslate = material(\"Welsh slate roof\", \"405C6C\", 0.76, noise=5.8)\nshutter_blue = material(\"Blue shutters\", \"34777C\", 0.68, noise=4.0)\nshutter_red = material(\"Red shutters\", \"93463B\", 0.68, noise=4.0)\n\nglass = material(\"Lantern sea glass\", \"87C3CC\", 0.13, 0.08, alpha=0.20)\nwindow_glow = material(\"Cottage window glow\", \"FFB85E\", 0.35, strength=3.2)\nlamp_glow = material(\"Pier lamp glow\", \"FFC46C\", 0.29, strength=6.0)\nbeacon_glow = material(\"Beacon incandescent core\", \"FFD783\", 0.20, strength=17.0)\nlens_glow = material(\"Fresnel crystal\", \"FFD59A\", 0.19, 0.16, strength=1.8)\n\nbark = material(\"Cedar bark\", \"62432D\", 0.94, noise=5.6)\npine1 = material(\"Pine deep needles\", \"194C43\", 0.90, noise=3.0)\npine2 = material(\"Pine green needles\", \"27715A\", 0.90, noise=3.2)\npine3 = material(\"Pine tips\", \"408760\", 0.90, noise=3.2)\n\nsea = material(\"Astra Ocean\", \"207D89\", 0.28, 0.14, noise=0.52)\nfoam = material(\"Shore foam\", \"D7F2E9\", 0.57, strength=0.10)\nsea_glint = material(\"Ocean highlights\", \"69B6B7\", 0.38, 0.05)\n\n\n# ---------------------------------------------------------------------------\n# Mesh helpers\n# ---------------------------------------------------------------------------\n\ndef empty(name, position=(0, 0, 0), rotation=(0, 0, 0), size=0.25):\n    obj = bpy.data.objects.new(name, None)\n    C.objects.link(obj)\n    obj.parent = P\n    obj.location = position\n    obj.rotation_euler = rotation\n    obj.empty_display_type = 'PLAIN_AXES'\n    obj.empty_display_size = size\n    return obj\n\n\ndef mesh_object(name, bm, mats, collection=None, parent=None):\n    mesh = bpy.data.meshes.new(name + \" Mesh\")\n    for mat in mats:\n        mesh.materials.append(mat)\n\n    bm.normal_update()\n    bm.to_mesh(mesh)\n    bm.free()\n    mesh.update()\n\n    obj = bpy.data.objects.new(name, mesh)\n    (collection or C).objects.link(obj)\n    obj.parent = parent\n    return obj\n\n\ndef batch(bm, mat, position=(0, 0, 0), rotation=(0, 0, 0)):\n    key = (C, P, mat)\n\n    if key not in batches:\n        batches[key] = bmesh.new()\n\n    target = batches[key]\n\n    matrix = (\n        Matrix.Translation(Vector(position))\n        @ Euler(tuple(rotation), 'XYZ').to_matrix().to_4x4()\n    )\n    bm.transform(matrix)\n\n    copied = {v: target.verts.new(v.co) for v in bm.verts}\n\n    for face in bm.faces:\n        new_face = target.faces.new([copied[v] for v in face.verts])\n        new_face.smooth = face.smooth\n\n    bm.free()\n\n\ndef box(position, dimensions, mat, rotation=(0, 0, 0), bevel=0.0):\n    bm = bmesh.new()\n    bmesh.ops.create_cube(bm, size=1.0)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(dimensions))\n\n    if bevel > 0:\n        bm.normal_update()\n        bmesh.ops.bevel(\n            bm, geom=list(bm.edges),\n            offset=min(bevel, min(dimensions) * 0.24),\n            segments=1, profile=0.5, affect='EDGES'\n        )\n\n    batch(bm, mat, position, rotation)\n\n\ndef cone(position, radius1, radius2, height, mat, sides=16,\n         rotation=(0, 0, 0), smooth=False):\n    bm = bmesh.new()\n    bmesh.ops.create_cone(\n        bm, cap_ends=True, cap_tris=False, segments=sides,\n        radius1=radius1, radius2=radius2, depth=height\n    )\n\n    if smooth:\n        for face in bm.faces:\n            if len(face.verts) <= 4:\n                face.smooth = True\n\n    batch(bm, mat, position, rotation)\n\n\ndef cylinder(position, radius, height, mat, sides=16,\n             rotation=(0, 0, 0), smooth=False):\n    cone(position, radius, radius, height, mat, sides, rotation, smooth)\n\n\ndef beam(a, b, radius, mat, sides=8):\n    a, b = Vector(a), Vector(b)\n    delta = b - a\n    if delta.length < 0.0001:\n        return\n    rotation = delta.to_track_quat('Z', 'Y').to_euler()\n    cylinder((a + b) / 2, radius, delta.length, mat, sides, rotation)\n\n\ndef block_beam(a, b, width, depth, mat):\n    a, b = Vector(a), Vector(b)\n    delta = b - a\n    rotation = delta.to_track_quat('Z', 'Y').to_euler()\n    box((a + b) / 2, (width, depth, delta.length), mat, rotation, 0.012)\n\n\ndef pebble(position, dimensions, mat, subdivisions=1,\n           rotation=(0, 0, 0)):\n    bm = bmesh.new()\n    bmesh.ops.create_icosphere(bm, subdivisions=subdivisions, radius=1.0)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(dimensions))\n    batch(bm, mat, position, rotation)\n\n\ndef hoop(position, major, minor, mat, rotation=(0, 0, 0),\n         segments=32, tube_segments=6):\n    bm = bmesh.new()\n    rings = []\n\n    for i in range(segments):\n        a = tau * i / segments\n        row = []\n        for j in range(tube_segments):\n            b = tau * j / tube_segments\n            radius = major + minor * cos(b)\n            row.append(bm.verts.new((\n                radius * cos(a), radius * sin(a), minor * sin(b)\n            )))\n        rings.append(row)\n\n    for i in range(segments):\n        for j in range(tube_segments):\n            face = bm.faces.new((\n                rings[i][j],\n                rings[(i + 1) % segments][j],\n                rings[(i + 1) % segments][(j + 1) % tube_segments],\n                rings[i][(j + 1) % tube_segments]\n            ))\n            face.smooth = True\n\n    batch(bm, mat, position, rotation)\n\n\ndef solid(vertices, faces, mat):\n    bm = bmesh.new()\n    verts = [bm.verts.new(v) for v in vertices]\n    for indices in faces:\n        bm.faces.new([verts[i] for i in indices])\n    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))\n    batch(bm, mat)\n\n\ndef flush_batches():\n    for (collection, parent, mat), bm in batches.items():\n        prefix = parent.name if parent else collection.name\n        mesh_object(prefix + \" | \" + mat.name, bm, [mat], collection, parent)\n    batches.clear()\n\n\n# ---------------------------------------------------------------------------\n# Island geology\n# ---------------------------------------------------------------------------\n\nGROUND = 2.42\nHILL = 6.50\nLIGHTHOUSE_X = -6.0\nLIGHTHOUSE_Y = 4.5\nBEACON_Z = HILL + 10.05\n\n\ndef shoreline_factor(a):\n    irregularity = (\n        1.0 + 0.025 * sin(5 * a + 0.7)\n        + 0.018 * cos(8 * a)\n        + 0.012 * sin(13 * a)\n    )\n    cove = 1.0 - 0.31 * max(0.0, -sin(a)) ** 9\n    return irregularity * cove\n\n\ndef shore(a, scale=1.0):\n    r = scale * shoreline_factor(a)\n    return 17.8 * r * cos(a), 1.0 + 17.0 * r * sin(a)\n\n\ndef make_island():\n    bm = bmesh.new()\n    count = 112\n\n    profile = [\n        (1.050, -1.45, -1.45),\n        (1.000, 0.00, 0.00),\n        (0.991, 0.25, 0.15),\n        (0.955, 0.62, 0.30),\n        (0.925, 0.72, 0.43),\n        (0.932, 1.14, 0.54),\n        (0.895, 1.55, 0.65),\n        (0.862, 1.84, 0.76),\n        (0.832, 2.14, 0.88),\n        (0.805, 2.28, 2.28),\n        (0.795, GROUND, GROUND),\n    ]\n\n    mats = [basalt, rock, rock2, rock3, sand, grass, grass_light]\n    rings = []\n\n    for row_index, (scale, cliff_z, beach_z) in enumerate(profile):\n        row = []\n        for i in range(count):\n            a = tau * i / count\n            x, y = shore(a, scale)\n            beach_weight = min(1.0, max(0.0, (-sin(a) - 0.60) / 0.23))\n            z = cliff_z * (1 - beach_weight) + beach_z * beach_weight\n\n            if 2 <= row_index <= 8:\n                z += 0.055 * sin(7 * a + row_index) * (1 - beach_weight)\n\n            row.append(bm.verts.new((x, y, z)))\n        rings.append(row)\n\n    for k in range(len(rings) - 1):\n        for i in range(count):\n            j = (i + 1) % count\n            a = tau * (i + 0.5) / count\n\n            face = bm.faces.new((\n                rings[k][i], rings[k][j],\n                rings[k + 1][j], rings[k + 1][i]\n            ))\n\n            if k == 0:\n                index = 0\n            elif k >= 9:\n                index = 5\n            elif -sin(a) > 0.72 and k <= 7:\n                index = 4\n            else:\n                index = (1, 2, 3, 1, 2, 3, 2, 1, 3)[min(k, 8)]\n                if rng.random() < 0.19:\n                    index = rng.choice((1, 2, 3))\n\n            face.material_index = index\n\n    cap = bm.faces.new(rings[-1])\n    cap.material_index = 5\n    bm.faces.new(list(reversed(rings[0]))).material_index = 0\n\n    bmesh.ops.triangulate(bm, faces=[cap])\n    mesh_object(\"Island - tidal terraces\", bm, mats, C)\n\n\ndef make_hill():\n    bm = bmesh.new()\n    count = 48\n\n    profile = [\n        (1.00, 1.72),\n        (1.00, 2.76),\n        (0.95, 3.00),\n        (0.91, 3.55),\n        (0.93, 3.78),\n        (0.86, 4.47),\n        (0.83, 4.67),\n        (0.81, 5.49),\n        (0.74, 5.78),\n        (0.72, 6.27),\n        (0.69, HILL),\n    ]\n\n    rings = []\n    for k, (scale, z) in enumerate(profile):\n        row = []\n        for i in range(count):\n            a = tau * i / count\n            radius = scale * (\n                1 + 0.038 * sin(5 * a + 0.9) + 0.026 * cos(8 * a)\n            )\n            x = LIGHTHOUSE_X + 7.65 * radius * cos(a)\n            y = LIGHTHOUSE_Y + 6.9 * radius * sin(a)\n            height = z if k in (0, len(profile) - 1) else (\n                z + 0.09 * sin(6 * a + k)\n            )\n            row.append(bm.verts.new((x, y, height)))\n        rings.append(row)\n\n    for k in range(len(rings) - 1):\n        for i in range(count):\n            j = (i + 1) % count\n            face = bm.faces.new((\n                rings[k][i], rings[k][j],\n                rings[k + 1][j], rings[k + 1][i]\n            ))\n            face.material_index = (\n                3 if k == len(rings) - 2\n                else rng.choice((0, 0, 1, 1, 2))\n            )\n\n    cap = bm.faces.new(rings[-1])\n    cap.material_index = 3\n    bm.faces.new(list(reversed(rings[0]))).material_index = 0\n    bmesh.ops.triangulate(bm, faces=[cap])\n\n    mesh_object(\"Watch Hill - layered granite\", bm,\n                [rock, rock2, rock3, grass_light], C)\n\n\nmake_island()\nmake_hill()\n\n# Cove seawall: individually cut blocks in staggered courses.\nstart_angle = -2.39\nend_angle = -0.76\n\nfor course in range(4):\n    count = 34\n    step = (end_angle - start_angle) / count\n    offset = 0.5 * step if course % 2 else 0\n\n    for i in range(count):\n        a0 = start_angle + i * step + offset\n        a1 = a0 + step\n        x0, y0 = shore(a0, 0.818)\n        x1, y1 = shore(a1, 0.818)\n\n        length = hypot(x1 - x0, y1 - y0)\n        yaw = atan2(y1 - y0, x1 - x0)\n        z = 1.025 + course * 0.395\n\n        box(\n            ((x0 + x1) / 2, (y0 + y1) / 2, z),\n            (length * 1.035, 0.49, 0.39),\n            rng.choice((rock2, rock3, path_stone)),\n            (0, 0, yaw), 0.017\n        )\n\nfor i in range(38):\n    a0 = start_angle + (end_angle - start_angle) * i / 38\n    a1 = start_angle + (end_angle - start_angle) * (i + 1) / 38\n    x0, y0 = shore(a0, 0.818)\n    x1, y1 = shore(a1, 0.818)\n\n    box(\n        ((x0 + x1) / 2, (y0 + y1) / 2, 2.435),\n        (hypot(x1 - x0, y1 - y0) * 1.03, 0.58, 0.15),\n        path_stone,\n        (0, 0, atan2(y1 - y0, x1 - x0)), 0.025\n    )\n\n# Broad landing and eight stone risers down to the pier.\nbox((3.0, -9.11, 1.57), (2.60, 3.35, 1.90), rock2, bevel=0.05)\nbox((3.0, -9.11, 2.565), (2.67, 3.38, 0.11),\n    path_stone, bevel=0.025)\n\nfor i in range(7):\n    top = 2.42 - 0.20 * i\n    y = -10.93 - 0.30 * i\n    box((3.0, y, (top - 0.14) / 2),\n        (2.48, 0.32, top + 0.14), rock2, bevel=0.015)\n    box((3.0, y, top - 0.035),\n        (2.51, 0.34, 0.07), path_stone, bevel=0.012)\n\n# Winding flagstone path between the cottages and hill.\nfor i in range(24):\n    t = i / 23\n    x = 3.0 + 1.25 * sin(t * pi) - 1.30 * t\n    y = -7.25 + 10.7 * t\n    for side in (-1, 1):\n        box(\n            (x + side * 0.32, y, GROUND + 0.025),\n            (0.59, 0.405, 0.055),\n            rng.choice((path_stone, rock3)),\n            (0, 0, rng.uniform(-0.12, 0.12)), 0.022\n        )\n\n# Large coastal rocks, kept out of the navigable cove.\nfor i in range(78):\n    a = rng.uniform(0, tau)\n    if sin(a) < -0.63:\n        continue\n    x, y = shore(a, rng.uniform(0.966, 1.033))\n    radius = rng.uniform(0.35, 1.08)\n    pebble(\n        (x, y, rng.uniform(-0.08, 0.26)),\n        (radius, radius * rng.uniform(0.72, 1.25),\n         radius * rng.uniform(0.67, 1.26)),\n        rng.choice((rock, rock2, basalt)),\n        1, (rng.random(), rng.random(), rng.random() * tau)\n    )\n\n\n# ---------------------------------------------------------------------------\n# Lighthouse\n# ---------------------------------------------------------------------------\n\nC = collections[\"Lighthouse\"]\nP = None\n\ntower = empty(\"Lighthouse_Root\", (LIGHTHOUSE_X, LIGHTHOUSE_Y, HILL))\nP = tower\n\ncylinder((0, 0, 0.16), 2.37, 0.32, basalt, 24)\ncone((0, 0, 0.40), 2.24, 2.08, 0.32, rock3, 24)\n\n\ndef tower_radius(z):\n    return 2.07 - 0.082 * (z - 0.52)\n\n\nstripe_height = 1.55\nfor i in range(5):\n    z0 = 0.52 + stripe_height * i\n    z1 = z0 + stripe_height\n    paint = white if i % 2 == 0 else red\n\n    cone((0, 0, (z0 + z1) / 2),\n         tower_radius(z0), tower_radius(z1),\n         stripe_height + 0.006, paint, 24)\n\n    for k in (1, 2):\n        z = z0 + stripe_height * k / 3\n        cylinder((0, 0, z), tower_radius(z) + 0.014, 0.022,\n                 joint if i % 2 == 0 else red_dark, 24)\n\n# Recessed arched entry with a timber door and masonry surround.\nP = empty(\"Lighthouse Entrance\", (0, -2.055, 0.48),\n          (-atan(0.082), 0, 0))\nbox((0, -0.025, 0.69), (1.17, 0.15, 1.38), wood_dark, bevel=0.025)\ncylinder((0, -0.025, 1.38), 0.585, 0.15, wood_dark, 24, (pi / 2, 0, 0))\n\nfor i in range(6):\n    x = -0.445 + i * 0.178\n    height = 1.34 + sqrt(max(0.0, 0.49 ** 2 - x ** 2))\n    box((x, -0.132, height / 2), (0.166, 0.075, height),\n        wood if i % 2 else wood_light, bevel=0.009)\n\nfor x in (-0.661, 0.661):\n    box((x, -0.115, 0.68), (0.17, 0.22, 1.40),\n        path_stone, bevel=0.018)\n\nfor i in range(12):\n    a0 = pi * i / 12\n    a1 = pi * (i + 1) / 12\n    block_beam(\n        (0.66 * cos(a0), -0.115, 1.37 + 0.66 * sin(a0)),\n        (0.66 * cos(a1), -0.115, 1.37 + 0.66 * sin(a1)),\n        0.175, 0.205, path_stone\n    )\n\nfor z in (0.39, 1.13):\n    box((0, -0.20, z), (1.00, 0.055, 0.065), iron, bevel=0.008)\npebble((0.32, -0.25, 0.79), (0.065, 0.055, 0.065), brass, 2)\n\nP = tower\n\nfor i in range(3):\n    height = 0.48 - i * 0.16\n    box((0, -2.24 - i * 0.35, height / 2),\n        (1.72 + 0.10 * i, 0.43, height),\n        path_stone, bevel=0.028)\n\n# Narrow recessed tower windows with stone lintels.\nfor index, (a, z) in enumerate((\n    (-0.84, 2.95), (0.72, 3.62), (-0.10, 5.22),\n    (1.52, 6.08), (-1.35, 6.55), (2.90, 4.22)\n)):\n    r = tower_radius(z) - 0.012\n    P = empty(\"Tower Window %02d\" % (index + 1),\n              (r * sin(a), -r * cos(a), z),\n              (-atan(0.082), 0, a))\n\n    box((0, -0.024, 0), (0.47, 0.10, 0.82), iron, bevel=0.018)\n    box((0, -0.085, 0), (0.315, 0.05, 0.65),\n        window_glow, bevel=0.012)\n\n    for x in (-0.24, 0.24):\n        box((x, -0.104, 0), (0.07, 0.10, 0.86), path_stone)\n    for h in (-0.435, 0.435):\n        box((0, -0.115, h), (0.57, 0.15, 0.087), path_stone)\n    box((0, -0.126, 0), (0.335, 0.035, 0.034), iron)\n    P = tower\n\n# Gallery corbels and cantilever.\nfor i in range(16):\n    a = tau * i / 16\n    beam(\n        (1.40 * cos(a), 1.40 * sin(a), 7.67),\n        (2.00 * cos(a), 2.00 * sin(a), 8.34),\n        0.084, iron\n    )\n\ncone((0, 0, 8.31), 1.54, 2.10, 0.32, white, 32)\ncylinder((0, 0, 8.51), 2.17, 0.16, iron, 32)\ncylinder((0, 0, 8.62), 2.10, 0.09, path_stone, 32)\n\nfor i in range(24):\n    a = tau * i / 24\n    cylinder((2.03 * cos(a), 2.03 * sin(a), 9.12), 0.032, 0.94, iron, 8)\n\nhoop((0, 0, 9.59), 2.03, 0.052, iron, segments=48)\nhoop((0, 0, 9.15), 2.03, 0.023, iron, segments=48)\n\n# Lantern room and glazing.\ncylinder((0, 0, 8.88), 1.40, 0.43, red, 24)\ncylinder((0, 0, 9.13), 1.43, 0.09, brass, 24)\ncylinder((0, 0, 10.07), 1.31, 1.82, glass, 16)\ncylinder((0, 0, 11.03), 1.46, 0.14, iron, 24)\n\nfor i in range(12):\n    a = tau * i / 12\n    cylinder((1.32 * cos(a), 1.32 * sin(a), 10.07),\n             0.048, 1.90, iron, 8)\n\nhoop((0, 0, 10.10), 1.325, 0.031, brass)\n\n# Animated Fresnel assembly.\nlens = empty(\"Fresnel_Rotor\", (0, 0, 10.05))\nP = lens\n\ncylinder((0, 0, -0.75), 0.55, 0.14, brass, 24)\ncylinder((0, 0, 0.75), 0.53, 0.12, brass, 24)\ncylinder((0, 0, 0), 0.245, 1.16, beacon_glow, 24, smooth=True)\n\nfor i in range(11):\n    z = -0.62 + i * 0.124\n    radius = 0.50 + 0.19 * cos(z / 0.67 * pi / 2)\n    hoop((0, 0, z), radius, 0.052, lens_glow, segments=32)\n\nfor i in range(4):\n    a = tau * i / 4\n    cylinder((0.76 * cos(a), 0.76 * sin(a), 0),\n             0.035, 1.51, brass, 8)\n\nhoop((0, 0, 0), 0.80, 0.038, brass, (pi / 2, 0, 0))\nhoop((0, 0, 0), 0.80, 0.038, brass, (0, pi / 2, 0))\n\n# Asymmetric reflector gives the rotation a readable directional silhouette.\nfor i in range(7):\n    a = pi * 0.22 + i * pi * 0.085\n    x, y = 0.84 * cos(a), 0.84 * sin(a)\n    box((x, y, 0), (0.245, 0.045, 1.17),\n        brass, (0, 0, a + pi / 2), 0.008)\n\nfor frame in range(1, 122):\n    lens.rotation_euler.z = tau * (frame - 1) / 120\n    lens.keyframe_insert(data_path=\"rotation_euler\", index=2, frame=frame)\n\nP = tower\n\n# Copper dome with radial ribs and lightning finial.\ncylinder((0, 0, 11.16), 1.61, 0.14, copper_dark, 32)\n\nroof_profile = [\n    (1.57, 11.22), (1.53, 11.44), (1.39, 11.76),\n    (1.16, 12.04), (0.86, 12.26), (0.48, 12.43),\n    (0.14, 12.54)\n]\n\nfor index in range(len(roof_profile) - 1):\n    r0, z0 = roof_profile[index]\n    r1, z1 = roof_profile[index + 1]\n    cone((0, 0, (z0 + z1) / 2), r0, r1,\n         z1 - z0, copper, 32, smooth=True)\n\nfor i in range(12):\n    a = tau * i / 12\n    for k in range(len(roof_profile) - 1):\n        r0, z0 = roof_profile[k]\n        r1, z1 = roof_profile[k + 1]\n        beam(((r0 + 0.012) * cos(a), (r0 + 0.012) * sin(a), z0),\n             ((r1 + 0.012) * cos(a), (r1 + 0.012) * sin(a), z1),\n             0.022, copper_dark, 6)\n\npebble((0, 0, 12.62), (0.19, 0.19, 0.19), brass, 2)\ncone((0, 0, 13.16), 0.074, 0.012, 1.10, brass, 12)\nbeam((-0.34, 0, 12.97), (0.34, 0, 12.97), 0.022, brass)\n\nP = None\n\n\n# ---------------------------------------------------------------------------\n# Harbor cottages\n# ---------------------------------------------------------------------------\n\nC = collections[\"Cottages\"]\n\n\ndef cottage(index, position, width, depth, yaw, wall_mat, roof_mat, trim):\n    global P\n\n    root = empty(\"Cottage_%02d\" % index,\n                 (position[0], position[1], GROUND), (0, 0, yaw))\n    P = root\n\n    half = width / 2\n    front = -depth / 2\n    eave = 2.62\n    rise = 1.30 + 0.12 * (index % 2)\n\n    box((0, 0, 0.19), (width + 0.14, depth + 0.14, 0.38),\n        rock2, bevel=0.04)\n    box((0, 0, 1.48), (width, depth, 2.34), wall_mat, bevel=0.035)\n\n    solid(\n        [\n            (-half, front, eave), (half, front, eave),\n            (0, front, eave + rise),\n            (-half, -front, eave), (half, -front, eave),\n            (0, -front, eave + rise)\n        ],\n        [(0, 1, 2), (3, 5, 4), (0, 3, 4, 1),\n         (1, 4, 5, 2), (2, 5, 3, 0)],\n        wall_mat\n    )\n\n    # Exposed timber frame.\n    for x in (-half, half):\n        for y in (front, -front):\n            box((x, y, 1.50), (0.15, 0.15, 2.45),\n                wood_dark, bevel=0.015)\n\n    for z in (0.40, 2.55):\n        box((0, front - 0.045, z), (width + 0.18, 0.14, 0.14),\n            wood_dark, bevel=0.012)\n\n    box((0, front - 0.05, 3.13), (0.105, 0.14, 1.08), wood_dark)\n\n    # Roof slabs and raised horizontal tile courses.\n    overhang = 0.28\n    run = half + overhang\n    slope = atan(rise / half)\n    actual_rise = run * rise / half\n    length = hypot(run, actual_rise)\n    ridge_z = eave + rise + 0.08\n\n    for side in (-1, 1):\n        angle = side * slope\n        center_z = ridge_z - actual_rise / 2\n\n        box((side * run / 2, 0, center_z),\n            (length, depth + 0.64, 0.17), roof_mat,\n            (0, angle, 0), 0.025)\n\n        for course in range(1, 7):\n            t = course / 7\n            x = side * run * t\n            z = ridge_z - actual_rise * t + 0.097\n            box((x, 0, z), (0.105, depth + 0.65, 0.055),\n                roof_mat, (0, angle, 0), 0.012)\n\n        block_beam(\n            (0, front - 0.32, ridge_z),\n            (side * run, front - 0.32, ridge_z - actual_rise),\n            0.14, 0.15, wood_dark\n        )\n\n    cylinder((0, 0, ridge_z + 0.11), 0.113, depth + 0.74,\n             roof_mat, 12, (pi / 2, 0, 0))\n\n    # Stone chimney.\n    chimney_x = half * 0.57\n    box((chimney_x, 0.52, 3.52), (0.52, 0.57, 1.74),\n        rock2, bevel=0.035)\n    for z in (3.36, 3.70, 4.04):\n        box((chimney_x, 0.52, z), (0.55, 0.60, 0.045),\n            rock3, bevel=0.009)\n    box((chimney_x, 0.52, 4.40), (0.70, 0.74, 0.16),\n        path_stone, bevel=0.027)\n    box((chimney_x, 0.52, 4.49), (0.41, 0.43, 0.045), basalt)\n\n    # Timber door.\n    door_x = -width * 0.235\n    box((door_x, front - 0.082, 1.305),\n        (1.01, 0.16, 1.93), wood_dark, bevel=0.025)\n\n    for i in range(5):\n        x = door_x + (i - 2) * 0.164\n        box((x, front - 0.178, 1.305),\n            (0.155, 0.065, 1.77), wood_light if i % 2 else wood,\n            bevel=0.007)\n\n    for z in (0.70, 1.96):\n        box((door_x, front - 0.225, z), (0.89, 0.06, 0.095), wood_dark)\n    pebble((door_x + 0.28, front - 0.27, 1.22),\n           (0.058, 0.045, 0.058), brass, 2)\n\n    for k in range(3):\n        h = 0.39 - 0.13 * k\n        box((door_x, front - 0.23 - 0.30 * k, h / 2),\n            (1.24 + k * 0.09, 0.35, h), path_stone, bevel=0.024)\n\n    # Front and side windows, assembled in local frame coordinates.\n    windows = [\n        (width * 0.225, front - 0.06, 1.50, 0.0),\n        (half + 0.06, 0.0, 1.52, pi / 2),\n        (-half - 0.06, 0.0, 1.52, -pi / 2)\n    ]\n\n    for window_index, (x, y, z, rotation) in enumerate(windows):\n        frame = empty(\"Cottage %d Window %d\" % (index, window_index),\n                      (x, y, z), (0, 0, rotation))\n        P = frame\n\n        box((0, 0, 0), (1.09, 0.13, 1.14), wood_dark, bevel=0.022)\n        box((0, -0.084, 0), (0.92, 0.055, 0.96), window_glow,\n            bevel=0.01)\n\n        for xx in (-0.46, 0, 0.46):\n            box((xx, -0.13, 0), (0.047, 0.055, 1.03), wood_dark)\n        for zz in (-0.48, 0, 0.48):\n            box((0, -0.13, zz), (0.98, 0.055, 0.046), wood_dark)\n\n        box((0, -0.115, -0.59), (1.23, 0.26, 0.105),\n            path_stone, bevel=0.015)\n\n        if window_index == 0:\n            for side in (-1, 1):\n                box((side * 0.675, -0.04, 0), (0.23, 0.09, 1.04),\n                    trim, bevel=0.018)\n                for zz in (-0.32, 0.32):\n                    box((side * 0.675, -0.11, zz),\n                        (0.24, 0.045, 0.062), wood_dark)\n\n            empty(\"Hearth_%02d\" % index, (0, -0.43, 0), size=0.12)\n\n        P = root\n\n    # Attic porthole.\n    cylinder((0, front - 0.10, 3.13), 0.245, 0.13,\n             wood_dark, 16, (pi / 2, 0, 0))\n    cylinder((0, front - 0.179, 3.13), 0.169, 0.04,\n             window_glow, 16, (pi / 2, 0, 0))\n    box((0, front - 0.21, 3.13), (0.035, 0.025, 0.35), wood_dark)\n\n    P = None\n\n\ncottage(1, (-7.15, -5.03), 3.85, 3.00, 0.12, plaster, tile, shutter_blue)\ncottage(2, (-1.00, -4.62), 4.15, 3.05, -0.055, plaster2, slate, shutter_red)\ncottage(3, (7.45, -4.55), 3.90, 3.10, -0.18, plaster3, tile2, shutter_blue)\n\n\n# ---------------------------------------------------------------------------\n# Pier\n# ---------------------------------------------------------------------------\n\nC = collections[\"Pier\"]\nP = empty(\"Pier_Root\")\n\nDECK = 1.02\nPIER_X = 3.0\n\nfor x in (1.93, 3.00, 4.07):\n    box((x, -17.60, 0.75), (0.20, 9.75, 0.25),\n        wood_dark, bevel=0.018)\n\nfor i in range(36):\n    y = -12.8 - (i + 0.5) * 9.6 / 36\n    box(\n        (PIER_X + rng.uniform(-0.018, 0.018), y,\n         0.94 + rng.uniform(-0.004, 0.004)),\n        (2.66 + rng.uniform(-0.04, 0.04), 0.253, 0.16),\n        rng.choice((wood_light, wood_light, wood, wood_gold)),\n        (0, 0, rng.uniform(-0.004, 0.004)), 0.014\n    )\n\n    for x in (1.94, 4.06):\n        cylinder((x, y, 1.024), 0.018, 0.012, iron, 6)\n\npile_y = [-13.08, -15.34, -17.60, -19.86, -22.12]\n\nfor x in (1.68, 4.32):\n    for y in pile_y:\n        cylinder((x, y, 0.015), 0.164, 2.57, wood_dark, 12)\n        cylinder((x, y, 1.29), 0.176, 0.085, wood_light, 12)\n        cylinder((x, y, 1.16), 0.173, 0.055, iron, 12)\n\n    for y0, y1 in zip(pile_y[:-1], pile_y[1:]):\n        block_beam((x, y0, 0.13), (x, y1, 0.73), 0.12, 0.13, wood)\n        block_beam((x, y0, 0.73), (x, y1, 0.13), 0.12, 0.13, wood)\n\nfor y in pile_y:\n    box((3.0, y, 0.65), (2.86, 0.20, 0.22), wood_dark, bevel=0.015)\n\n# Cast iron mooring bits.\nfor x, y in ((2.02, -14.5), (4.00, -16.2),\n             (2.02, -20.75), (4.00, -20.75)):\n    cylinder((x, y, 1.077), 0.17, 0.11, iron, 12)\n    cylinder((x, y, 1.225), 0.097, 0.24, iron, 12)\n    cylinder((x, y, 1.36), 0.156, 0.074, iron, 12)\n    cylinder((x, y, 1.402), 0.117, 0.018, brass, 12)\n\n# Coils and short loose rope tails.\nfor x, y in ((2.26, -18.91), (3.64, -14.13)):\n    for i in range(5):\n        hoop((x, y, DECK + 0.027 + 0.006 * i),\n             0.135 + 0.039 * i, 0.022, rope, segments=24)\n    beam((x + 0.28, y, 1.05), (x + 0.37, y - 0.35, 1.05), 0.021, rope)\n    beam((x + 0.37, y - 0.35, 1.05),\n         (x + 0.19, y - 0.53, 1.05), 0.021, rope)\n\n\ndef pier_lantern(index, x, y, side):\n    box((x, y, 2.16), (0.155, 0.155, 2.30), wood_dark, bevel=0.016)\n    box((x + side * 0.31, y, 3.29), (0.81, 0.14, 0.14),\n        wood_light, bevel=0.018)\n\n    block_beam((x, y, 2.81), (x + side * 0.47, y, 3.28),\n               0.085, 0.085, wood)\n\n    lx = x + side * 0.57\n    beam((lx, y, 3.29), (lx, y, 3.02), 0.022, iron)\n    cone((lx, y, 2.993), 0.20, 0.09, 0.14, iron, 8)\n    cylinder((lx, y, 2.775), 0.136, 0.33, lamp_glow, 8)\n    cylinder((lx, y, 2.585), 0.174, 0.068, iron, 8)\n\n    for i in range(4):\n        a = tau * i / 4 + pi / 4\n        cylinder((lx + 0.143 * cos(a), y + 0.143 * sin(a), 2.78),\n                 0.015, 0.34, iron, 6)\n\n    empty(\"WharfGlow_%02d\" % index, (lx, y, 2.43), size=0.10)\n\n\npier_lantern(1, 4.32, -15.34, -1)\npier_lantern(2, 1.68, -17.60, 1)\npier_lantern(3, 4.32, -19.86, -1)\n\n\ndef dock_crate(x, y, z, size):\n    half = size / 2\n    box((x, y, z + half), (size, size, size), wood, bevel=0.028)\n\n    for i in range(4):\n        xx = x + (i - 1.5) * size * 0.23\n        box((xx, y - half - 0.012, z + half),\n            (size * 0.212, 0.038, size * 0.84),\n            wood_light if i % 2 else wood_gold)\n\n    for sign in (-1, 1):\n        for h in (0.07, size - 0.07):\n            box((x, y + sign * (half + 0.021), z + h),\n                (size + 0.05, 0.07, 0.11), wood_dark, bevel=0.009)\n\n    block_beam((x - half + 0.06, y - half - 0.07, z + 0.10),\n               (x + half - 0.06, y - half - 0.07, z + size - 0.10),\n               0.075, 0.065, wood_dark)\n\n\ndock_crate(3.58, -17.12, DECK, 0.72)\ndock_crate(3.57, -17.92, DECK, 0.74)\ndock_crate(3.57, -17.50, DECK + 0.75, 0.65)\ndock_crate(2.28, -15.55, DECK, 0.65)\n\nP = None\n\n\n# ---------------------------------------------------------------------------\n# Coastal vegetation\n# ---------------------------------------------------------------------------\n\nC = collections[\"Foliage\"]\n\n\ndef pine(x, y, z, height):\n    trunk_h = height * 0.60\n    cone((x, y, z + trunk_h / 2),\n         height * 0.047, height * 0.027, trunk_h, bark, 9)\n\n    for i, (base, top, radius, mat) in enumerate((\n        (0.21, 0.64, 0.275, pine1),\n        (0.39, 0.83, 0.228, pine2),\n        (0.59, 1.00, 0.167, pine3)\n    )):\n        h = (top - base) * height\n        cone((x, y, z + (base + top) * height / 2),\n             radius * height, 0.015, h, mat, 10,\n             (0, 0, i * 0.27 + rng.uniform(-0.12, 0.12)))\n\n\ntree_clusters = [\n    (3.1, 6.8, 5), (7.0, 7.3, 6), (9.2, 3.3, 5),\n    (10.8, -0.3, 4), (3.5, 10.6, 4), (-1.4, 12.1, 3),\n    (-8.7, 11.4, 3), (-11.4, 7.4, 3)\n]\n\nfor cx, cy, count in tree_clusters:\n    for i in range(count):\n        a = tau * i / count + rng.uniform(-0.23, 0.23)\n        radius = 0.0 if i == 0 else rng.uniform(0.95, 1.85)\n        x, y = cx + radius * cos(a), cy + radius * sin(a)\n\n        angle = atan2((y - 1) / 17.0, x / 17.8)\n        norm = hypot(x / 17.8, (y - 1) / 17.0)\n        hill_distance = hypot((x + 6) / 7.65, (y - 4.5) / 6.9)\n\n        if norm >= shoreline_factor(angle) * 0.755 or hill_distance < 1.03:\n            continue\n\n        pine(x, y, GROUND - 0.035, rng.uniform(2.4, 4.55))\n\nfor x, y, h in (\n    (-9.45, 5.35, 3.0), (-8.85, 6.62, 2.75),\n    (-4.05, 7.12, 2.55), (-3.36, 5.95, 2.2),\n    (-9.22, 3.45, 2.32)\n):\n    pine(x, y, HILL - 0.035, h)\n\n# Low, scattered coastal shrubs.\nfor i in range(54):\n    a = rng.uniform(0, tau)\n    x, y = shore(a, rng.uniform(0.675, 0.765))\n    if y < -3.0 or hypot((x + 6) / 7.65, (y - 4.5) / 6.9) < 1.0:\n        continue\n    r = rng.uniform(0.18, 0.43)\n    pebble((x, y, GROUND + 0.10), (r, r * 0.84, r * 0.71),\n           rng.choice((pine2, pine3, grass_light)), 1)\n\n\n# ---------------------------------------------------------------------------\n# Gameplay markers\n# ---------------------------------------------------------------------------\n\nC = collections[\"Markers\"]\nP = None\n\nwater_markers = {\n    \"SPAWN_BOAT\": (0.0, -25.40, 0.0),\n    \"DOCK_DELIVERY\": (6.15, -20.30, 0.0),\n    \"BUOY_SPOT_1\": (-9.0, -19.0, 0.0),\n    \"BUOY_SPOT_2\": (11.0, -18.0, 0.0),\n    \"BUOY_SPOT_3\": (22.0, 1.0, 0.0),\n    \"BUOY_SPOT_4\": (-22.0, 5.0, 0.0),\n    \"REEF_HAZARD_1\": (-20.0, -10.0, 0.0),\n    \"REEF_HAZARD_2\": (19.0, -13.0, 0.0),\n    \"REEF_HAZARD_3\": (6.0, 22.0, 0.0),\n    \"CRATE_SPAWN_1\": (-13.0, -15.0, 0.0),\n    \"CRATE_SPAWN_2\": (9.0, -23.0, 0.0),\n    \"CRATE_SPAWN_3\": (21.0, 8.0, 0.0),\n}\n\nfor name, position in water_markers.items():\n    x, y, z = position\n    a = atan2((y - 1.0) / 17.0, x / 17.8)\n    normalized_radius = hypot(x / 17.8, (y - 1.0) / 17.0)\n\n    if normalized_radius <= shoreline_factor(a) + 0.045:\n        raise ValueError(f\"{name} is too close to the island\")\n\n    if 1.2 < x < 4.8 and -22.9 < y < -10.0:\n        raise ValueError(f\"{name} overlaps the pier\")\n\n    marker = empty(name, position, size=0.42)\n    marker[\"astra_marker\"] = True\n    marker[\"waterline\"] = True\n\nmarker = empty(\"BEACON_LIGHT\",\n               (LIGHTHOUSE_X, LIGHTHOUSE_Y, BEACON_Z), size=0.40)\nmarker[\"astra_marker\"] = True\n\n\n# ---------------------------------------------------------------------------\n# Ocean and foam\n# ---------------------------------------------------------------------------\n\nC = collections[\"Ocean\"]\n\nbm = bmesh.new()\nbmesh.ops.create_grid(bm, x_segments=168, y_segments=168, size=60.0)\n\nfor v in bm.verts:\n    x, y, _ = v.co\n\n    min_distance = min(\n        hypot(x - p[0], y - p[1]) for p in water_markers.values()\n    )\n    marker_factor = max(0.0, min(1.0, (min_distance - 3.2) / 3.0))\n    coast_factor = max(0.0, min(1.0, (hypot(x, y) - 18.0) / 5.0))\n\n    amplitude = marker_factor * coast_factor\n\n    v.co.z = amplitude * (\n        0.037 * sin(0.89 * x + 0.43 * y)\n        + 0.026 * sin(1.12 * y - 0.27 * x)\n        + 0.012 * cos(1.73 * x + 0.37 * y)\n    )\n\nfor face in bm.faces:\n    face.smooth = True\n\nmesh_object(\"Ocean_Surface\", bm, [sea], C)\n\n\ndef foam_strip(name, start, end, inner, outer, elevation, count):\n    bm = bmesh.new()\n    rows = []\n\n    for i in range(count + 1):\n        t = i / count\n        a = start + (end - start) * t\n        variation = 0.0027 * sin(17 * a + 0.8)\n        x0, y0 = shore(a, inner + variation)\n        x1, y1 = shore(a, outer + variation + 0.002 * sin(27 * a))\n\n        rows.append((\n            bm.verts.new((x0, y0, elevation)),\n            bm.verts.new((x1, y1, elevation))\n        ))\n\n    for i in range(count):\n        bm.faces.new((rows[i][0], rows[i][1],\n                      rows[i + 1][1], rows[i + 1][0]))\n\n    mesh_object(name, bm, [foam], C)\n\n\nfoam_strip(\"Shoreline Foam\", 0.0, tau, 1.0015, 1.0125, 0.037, 224)\n\nfor i in range(15):\n    a = tau * i / 15 + rng.uniform(-0.025, 0.025)\n    foam_strip(\"Breaking Wave %02d\" % i, a, a + rng.uniform(0.11, 0.26),\n               1.025, 1.032, 0.045, 11)\n\n# Fine stylized glints in the cove and open sea.\nfor i in range(135):\n    x = rng.uniform(-37, 37)\n    y = rng.uniform(-34, 30)\n\n    if hypot(x, y - 1) < 19.6:\n        continue\n\n    if any(hypot(x - p[0], y - p[1]) < 2.9\n           for p in water_markers.values()):\n        continue\n\n    length = rng.uniform(0.35, 1.65)\n    box((x, y, 0.081), (length, 0.035, 0.012), sea_glint,\n        (0, 0, rng.uniform(-0.22, 0.22)))\n\nflush_batches()\n\nscene.frame_set(1)\nbpy.context.view_layer.update()\n\n\n# ---------------------------------------------------------------------------\n# Save and export\n# ---------------------------------------------------------------------------\n\ndef export_glb(path, use_sel=False):\n    if use_sel and not bpy.context.selected_objects:\n        raise RuntimeError(\"Selection export requested without selected objects\")\n\n    removed = []\n    try:\n        for tree, source, destination in procedural_links:\n            for link in list(destination.links):\n                tree.links.remove(link)\n            removed.append((tree, source, destination))\n\n        bpy.context.view_layer.update()\n\n        result = bpy.ops.export_scene.gltf(\n            filepath=str(path),\n            export_format='GLB',\n            export_apply=True,\n            export_yup=True,\n            export_materials='EXPORT',\n            use_selection=use_sel,\n            export_extras=True,\n            export_animations=True,\n            export_frame_range=True,\n            export_force_sampling=True\n        )\n\n        if 'FINISHED' not in result or not path.is_file():\n            raise RuntimeError(f\"Failed to export {path}\")\n\n    finally:\n        for tree, source, destination in removed:\n            tree.links.new(source, destination)\n\n\nblend_path = BLEND / \"island_harbor.blend\"\nglb_path = EXPORT / \"island_harbor.glb\"\n\nbpy.ops.wm.save_as_mainfile(filepath=str(blend_path))\nexport_glb(glb_path)\n\nprint(f\"Astra Harbor island saved: {blend_path}\")\nprint(f\"Astra Harbor island exported: {glb_path}\")\nprint(f\"Gameplay markers: {len(water_markers) + 1}\")\n```\n=== END FILE ===\n\n=== FILE: blender/scripts/build_courier_boat.py ===\n```python\n\"\"\"Build Astra Harbor's playable wooden courier tug.\n\nBlender design coordinates:\n    Forward = -Y\n    Up      = +Z\n    Water   = Z 0\n\nRun:\n    blender -b --python blender/scripts/build_courier_boat.py\n\"\"\"\n\nfrom pathlib import Path\nfrom math import sin, cos, pi, tau, atan2, hypot\n\nimport bpy\nimport bmesh\nfrom mathutils import Vector\n\n\nROOT = Path(__file__).resolve().parents[2]\nBLEND = ROOT / \"blend\"\nEXPORT = ROOT / \"exports\"\n\nfor directory in (BLEND, EXPORT):\n    directory.mkdir(parents=True, exist_ok=True)\n\nbpy.ops.wm.read_factory_settings(use_empty=True)\n\nscene = bpy.context.scene or bpy.data.scenes.new(\"Courier Boat\")\nif bpy.context.window:\n    bpy.context.window.scene = scene\n\nscene.name = \"Astra Harbor - Courier Boat\"\nscene.world = scene.world or bpy.data.worlds.new(\"Boat World\")\nscene.unit_settings.system = 'METRIC'\nscene.unit_settings.scale_length = 1.0\nscene.frame_start = 1\nscene.frame_end = 60\nscene.render.fps = 24\n\ncol = bpy.data.collections.new(\"CourierBoat\")\nscene.collection.children.link(col)\n\nprocedural_links = []\n\n\n# ---------------------------------------------------------------------------\n# Procedural PBR materials\n# ---------------------------------------------------------------------------\n\ndef rgba(hex_color, alpha=1.0):\n    h = hex_color.lstrip(\"#\")\n\n    def convert(v):\n        v /= 255.0\n        return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4\n\n    return tuple(convert(int(h[i:i + 2], 16)) for i in (0, 2, 4)) + (alpha,)\n\n\ndef set_bsdf_input(bsdf, name, value):\n    if name in bsdf.inputs:\n        bsdf.inputs[name].default_value = value\n\n\ndef material(name, color, roughness=0.55, metal=0.0,\n             noise=0.0, emission=0.0, alpha=1.0, wood=False):\n    mat = bpy.data.materials.new(name)\n    mat.use_nodes = True\n    color_value = rgba(color, alpha)\n    mat.diffuse_color = color_value\n\n    tree = mat.node_tree\n    nodes = tree.nodes\n    links = tree.links\n\n    p = nodes.get(\"Principled BSDF\")\n    if p is None:\n        p = nodes.new(\"ShaderNodeBsdfPrincipled\")\n        out = nodes.get(\"Material Output\") or nodes.new(\"ShaderNodeOutputMaterial\")\n        links.new(p.outputs[\"BSDF\"], out.inputs[\"Surface\"])\n\n    set_bsdf_input(p, \"Base Color\", color_value)\n    set_bsdf_input(p, \"Roughness\", roughness)\n    set_bsdf_input(p, \"Metallic\", metal)\n    set_bsdf_input(p, \"Alpha\", alpha)\n    set_bsdf_input(p, \"IOR\", 1.46)\n    set_bsdf_input(p, \"Specular IOR Level\", 0.42)\n\n    if wood:\n        set_bsdf_input(p, \"Coat Weight\", 0.16)\n        set_bsdf_input(p, \"Coat Roughness\", 0.29)\n\n    if emission:\n        set_bsdf_input(p, \"Emission Color\", color_value)\n        set_bsdf_input(p, \"Emission Strength\", emission)\n\n    if alpha < 1 and hasattr(mat, \"surface_render_method\"):\n        mat.surface_render_method = 'DITHERED'\n\n    if noise:\n        coord = nodes.new(\"ShaderNodeTexCoord\")\n        coord.location = (-780, 0)\n        socket = coord.outputs[\"Object\"]\n\n        if wood:\n            grain = nodes.new(\"ShaderNodeVectorMath\")\n            grain.operation = 'MULTIPLY'\n            grain.inputs[1].default_value = (5.6, 0.85, 7.0)\n            grain.location = (-610, 0)\n            links.new(socket, grain.inputs[0])\n            socket = grain.outputs[0]\n\n        texture = nodes.new(\"ShaderNodeTexNoise\")\n        texture.location = (-420, 0)\n        texture.inputs[\"Scale\"].default_value = noise\n        texture.inputs[\"Detail\"].default_value = 3.0\n        links.new(socket, texture.inputs[\"Vector\"])\n\n        mix = nodes.new(\"ShaderNodeMix\")\n        mix.data_type = 'RGBA'\n        mix.location = (-180, 70)\n        mix.inputs[6].default_value = tuple(\n            c * 0.62 for c in color_value[:3]\n        ) + (1.0,)\n        mix.inputs[7].default_value = tuple(\n            min(1.0, c * 1.38) for c in color_value[:3]\n        ) + (1.0,)\n\n        links.new(texture.outputs[\"Fac\"], mix.inputs[0])\n        links.new(mix.outputs[2], p.inputs[\"Base Color\"])\n        procedural_links.append((tree, mix.outputs[2], p.inputs[\"Base Color\"]))\n\n    return mat\n\n\noak = material(\"Boat | varnished oak\", \"995933\", 0.52, noise=3.2, wood=True)\nteak = material(\"Boat | deck teak\", \"C98D54\", 0.65, noise=3.8, wood=True)\nteak_light = material(\"Boat | honey teak\", \"D9A56A\", 0.60, noise=3.5, wood=True)\nwalnut = material(\"Boat | dark walnut\", \"503326\", 0.64, noise=4.2, wood=True)\nnavy = material(\"Boat | midnight navy\", \"16354A\", 0.44, noise=5.2)\ncrimson = material(\"Boat | crimson stripe\", \"BC3732\", 0.44, noise=5.0)\ncream = material(\"Boat | ivory enamel\", \"EFE4C7\", 0.42, noise=5.2)\nbrass = material(\"Boat | warm brass\", \"DEAA50\", 0.25, 0.84, noise=5.0)\niron = material(\"Boat | black iron\", \"242E34\", 0.42, 0.78)\nglass = material(\"Boat | wheelhouse glass\", \"79B5C7\", 0.12, 0.07, alpha=0.26)\nrope = material(\"Boat | hemp rope\", \"D7B17B\", 0.88, noise=8.0)\nred = material(\"Boat | life ring red\", \"E34131\", 0.53)\nwhite = material(\"Boat | life ring white\", \"F5F0DA\", 0.52)\nlamp = material(\"Boat | bow lamp\", \"FFD076\", 0.21, emission=8.0)\nport_light = material(\"Boat | port light\", \"FF3428\", 0.24, emission=5.0)\nstarboard_light = material(\"Boat | starboard light\", \"34F190\", 0.24, emission=5.0)\ninstrument = material(\"Boat | instrument dials\", \"83D6D1\", 0.30, emission=1.4)\n\n\n# ---------------------------------------------------------------------------\n# Geometry helpers and transform hierarchy\n# ---------------------------------------------------------------------------\n\ndef empty(name, location=(0, 0, 0), parent=None):\n    ob = bpy.data.objects.new(name, None)\n    col.objects.link(ob)\n    ob.parent = parent\n    ob.location = location\n    ob.empty_display_type = 'PLAIN_AXES'\n    ob.empty_display_size = 0.15\n    return ob\n\n\nroot = empty(\"CourierBoat\")\nheading = empty(\"Boat_ArtHeading\", parent=root)\nmotion = empty(\"Boat_HullMotion\", parent=heading)\n\nroot[\"asset_type\"] = \"playable_boat\"\nroot[\"waterline_z\"] = 0.0\nroot[\"blender_forward\"] = \"-Y\"\nroot[\"gltf_forward\"] = \"-Z\"\n\n\ndef finish(name, bm, mats, position=(0, 0, 0),\n           rotation=(0, 0, 0), parent=None):\n    mesh = bpy.data.meshes.new(name + \" Mesh\")\n\n    if not isinstance(mats, (tuple, list)):\n        mats = [mats]\n\n    for mat in mats:\n        mesh.materials.append(mat)\n\n    bm.normal_update()\n    bm.to_mesh(mesh)\n    bm.free()\n    mesh.update()\n\n    ob = bpy.data.objects.new(name, mesh)\n    col.objects.link(ob)\n    ob.parent = motion if parent is None else parent\n    ob.location = position\n    ob.rotation_euler = rotation\n    return ob\n\n\ndef box(name, position, dimensions, mat, rotation=(0, 0, 0),\n        bevel=0.0, parent=None):\n    bm = bmesh.new()\n    bmesh.ops.create_cube(bm, size=1.0)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(dimensions))\n\n    if bevel:\n        bm.normal_update()\n        bmesh.ops.bevel(\n            bm, geom=list(bm.edges),\n            offset=min(bevel, min(dimensions) * 0.23),\n            segments=2, profile=0.5, affect='EDGES'\n        )\n\n    return finish(name, bm, mat, position, rotation, parent)\n\n\ndef cone(name, position, r0, r1, depth, mat, sides=16,\n         rotation=(0, 0, 0), parent=None, smooth=False):\n    bm = bmesh.new()\n    bmesh.ops.create_cone(\n        bm, cap_ends=True, cap_tris=False, segments=sides,\n        radius1=r0, radius2=r1, depth=depth\n    )\n    if smooth:\n        for face in bm.faces:\n            face.smooth = len(face.verts) == 4\n\n    return finish(name, bm, mat, position, rotation, parent)\n\n\ndef cylinder(name, position, radius, depth, mat, sides=16,\n             rotation=(0, 0, 0), parent=None):\n    return cone(name, position, radius, radius, depth, mat,\n                sides, rotation, parent, True)\n\n\ndef beam(name, a, b, radius, mat, sides=8, parent=None):\n    a, b = Vector(a), Vector(b)\n    d = b - a\n\n    return cylinder(name, (a + b) / 2, radius, d.length, mat,\n                    sides, d.to_track_quat('Z', 'Y').to_euler(), parent)\n\n\ndef block_beam(name, a, b, width, depth, mat, parent=None):\n    a, b = Vector(a), Vector(b)\n    delta = b - a\n\n    return box(name, (a + b) / 2, (width, depth, delta.length),\n               mat, delta.to_track_quat('Z', 'Y').to_euler(),\n               min(width, depth) * 0.15, parent)\n\n\ndef ellipsoid(name, position, radii, mat, rotation=(0, 0, 0),\n              parent=None, subdivisions=2):\n    bm = bmesh.new()\n    bmesh.ops.create_icosphere(bm, radius=1.0, subdivisions=subdivisions)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(radii))\n    for f in bm.faces:\n        f.smooth = True\n    return finish(name, bm, mat, position, rotation, parent)\n\n\ndef torus(name, position, radius, tube, mat, rotation=(0, 0, 0),\n          segments=32, sides=8, parent=None, striped=False):\n    bm = bmesh.new()\n    rings = []\n\n    for i in range(segments):\n        a = tau * i / segments\n        row = []\n        for j in range(sides):\n            b = tau * j / sides\n            r = radius + tube * cos(b)\n            row.append(bm.verts.new((r * cos(a), r * sin(a), tube * sin(b))))\n        rings.append(row)\n\n    for i in range(segments):\n        for j in range(sides):\n            face = bm.faces.new((\n                rings[i][j],\n                rings[(i + 1) % segments][j],\n                rings[(i + 1) % segments][(j + 1) % sides],\n                rings[i][(j + 1) % sides]\n            ))\n            face.smooth = True\n            if striped:\n                face.material_index = 1 if (i % (segments // 4)) < 3 else 0\n\n    return finish(name, bm, mat, position, rotation, parent)\n\n\ndef polyhedron(name, vertices, faces, mat):\n    bm = bmesh.new()\n    verts = [bm.verts.new(v) for v in vertices]\n    for face in faces:\n        bm.faces.new([verts[i] for i in face])\n    bmesh.ops.recalc_face_normals(bm, faces=list(bm.faces))\n    return finish(name, bm, mat)\n\n\n# ---------------------------------------------------------------------------\n# Lofted hull\n# ---------------------------------------------------------------------------\n\n# Each station contains longitudinal position, half beam and keel depth.\nstations = [\n    (-1.72, 0.035, -0.135),\n    (-1.60, 0.235, -0.195),\n    (-1.40, 0.435, -0.260),\n    (-1.12, 0.635, -0.320),\n    (-0.78, 0.775, -0.360),\n    (-0.36, 0.842, -0.385),\n    (0.08, 0.850, -0.390),\n    (0.48, 0.836, -0.370),\n    (0.84, 0.790, -0.330),\n    (1.15, 0.725, -0.255),\n    (1.36, 0.665, -0.205),\n    (1.45, 0.607, -0.175),\n]\n\nhull_bm = bmesh.new()\nsections = []\n\nfor y, width, depth in stations:\n    half_section = [\n        (0.995 * width, 0.440),\n        (1.000 * width, 0.325),\n        (0.960 * width, 0.075),\n        (0.890 * width, -0.065),\n        (0.625 * width, depth * 0.65),\n        (0.075 * width, depth),\n    ]\n\n    cross_section = (\n        [(-x, z) for x, z in half_section]\n        + list(reversed(half_section))\n    )\n\n    sections.append([\n        hull_bm.verts.new((x, y, z)) for x, z in cross_section\n    ])\n\nsection_size = len(sections[0])\n\nfor i in range(len(sections) - 1):\n    for j in range(section_size):\n        k = (j + 1) % section_size\n\n        face = hull_bm.faces.new((\n            sections[i][j], sections[i + 1][j],\n            sections[i + 1][k], sections[i][k]\n        ))\n\n        if j == section_size - 1:\n            face.material_index = 3\n        else:\n            layer = min(j, section_size - 2 - j)\n            face.material_index = (0, 1, 2, 0, 0, 0)[layer]\n            face.smooth = layer in (0, 1, 2, 3, 4)\n\nhull_bm.faces.new(sections[0]).material_index = 0\nhull_bm.faces.new(list(reversed(sections[-1]))).material_index = 0\n\nbmesh.ops.recalc_face_normals(hull_bm, faces=list(hull_bm.faces))\nfinish(\"Hull - lofted timber shell\", hull_bm, [navy, oak, crimson, walnut])\n\n\ndef width_at(y):\n    for (y0, w0, _), (y1, w1, _) in zip(stations[:-1], stations[1:]):\n        if y0 <= y <= y1:\n            t = (y - y0) / (y1 - y0)\n            return w0 + t * (w1 - w0)\n    return stations[0][1] if y < stations[0][0] else stations[-1][1]\n\n\n# Gunwale, brass rubbing strip and keel.\nfor i in range(len(stations) - 1):\n    y0, w0, d0 = stations[i]\n    y1, w1, d1 = stations[i + 1]\n\n    for side in (-1, 1):\n        beam(\"Gunwale\", (side * w0 * 0.986, y0, 0.465),\n             (side * w1 * 0.986, y1, 0.465), 0.041, walnut, 10)\n\n        beam(\"Brass rub rail\", (side * w0 * 1.002, y0, 0.318),\n             (side * w1 * 1.002, y1, 0.318), 0.023, brass, 8)\n\n        beam(\"Waterline piping\", (side * w0 * 0.965, y0, 0.078),\n             (side * w1 * 0.965, y1, 0.078), 0.009, cream, 6)\n\n    block_beam(\"Keel\", (0, y0, d0 - 0.018),\n               (0, y1, d1 - 0.018), 0.077, 0.067, walnut)\n\nbeam(\"Stern gunwale\", (-0.60, 1.45, 0.465),\n     (0.60, 1.45, 0.465), 0.043, walnut, 10)\n\n# Individually fitted transverse deck boards.\nfor i in range(29):\n    y0 = -1.695 + i * 3.125 / 29\n    y1 = -1.695 + (i + 1) * 3.125 / 29 - 0.007\n    w0 = max(0.015, width_at(y0) * 0.968 - 0.032)\n    w1 = max(0.015, width_at(y1) * 0.968 - 0.032)\n\n    vertices = [\n        (-w0, y0, 0.438), (w0, y0, 0.438),\n        (w1, y1, 0.438), (-w1, y1, 0.438),\n        (-w0, y0, 0.460), (w0, y0, 0.460),\n        (w1, y1, 0.460), (-w1, y1, 0.460)\n    ]\n\n    faces = [\n        (0, 3, 2, 1), (4, 5, 6, 7),\n        (0, 1, 5, 4), (1, 2, 6, 5),\n        (2, 3, 7, 6), (3, 0, 4, 7)\n    ]\n\n    polyhedron(\"Deck board %02d\" % i, vertices, faces,\n               teak_light if i % 3 == 0 else teak)\n\n\n# ---------------------------------------------------------------------------\n# Wheelhouse cabin\n# ---------------------------------------------------------------------------\n\nbox(\"Cabin sill\", (0, -0.015, 0.515), (1.245, 1.40, 0.105),\n    walnut, bevel=0.025)\n\nbox(\"Cabin lower body\", (0, -0.015, 0.755), (1.18, 1.30, 0.405),\n    cream, bevel=0.035)\n\nfor side in (-1, 1):\n    for i in range(4):\n        box(\"Cabin side strake\",\n            (side * 0.596, -0.015, 0.602 + i * 0.094),\n            (0.022, 1.235, 0.016), teak, bevel=0.003)\n\nbox(\"Windshield sill\", (0, -0.67, 0.957),\n    (1.245, 0.094, 0.092), walnut, bevel=0.015)\nbox(\"Rear window sill\", (0, 0.635, 0.957),\n    (1.245, 0.094, 0.092), walnut, bevel=0.015)\n\nfront_bottom = -0.675\nfront_top = -0.485\nglass_bottom = 0.989\nglass_top = 1.565\nwind_height = glass_top - glass_bottom\nwind_delta = front_top - front_bottom\nwind_length = hypot(wind_height, wind_delta)\nwind_rotation = -atan2(wind_delta, wind_height)\n\nfor side in (-1, 1):\n    box(\"Sloping front windshield\",\n        (side * 0.278, (front_bottom + front_top) / 2,\n         (glass_bottom + glass_top) / 2),\n        (0.512, 0.022, wind_length), glass, (wind_rotation, 0, 0))\n\nfor x in (-0.58, 0, 0.58):\n    block_beam(\"Windshield mullion\",\n               (x, front_bottom, glass_bottom - 0.025),\n               (x, front_top, glass_top + 0.035),\n               0.060, 0.065, walnut)\n\nbox(\"Windshield header\", (0, front_top, 1.575),\n    (1.23, 0.085, 0.083), walnut, bevel=0.012)\n\n# Tapered side glazing, split into two panes.\nfor side in (-1, 1):\n    x = side * 0.58\n\n    outlines = [\n        [\n            (x, front_bottom, glass_bottom),\n            (x, -0.02, glass_bottom),\n            (x, -0.02, glass_top),\n            (x, front_top, glass_top)\n        ],\n        [\n            (x, 0.015, glass_bottom),\n            (x, 0.605, glass_bottom),\n            (x, 0.605, glass_top),\n            (x, 0.015, glass_top)\n        ]\n    ]\n\n    for outline in outlines:\n        bm = bmesh.new()\n        verts = [bm.verts.new(v) for v in outline]\n        bm.faces.new(verts if side > 0 else list(reversed(verts)))\n        finish(\"Wheelhouse side glass\", bm, glass)\n\n    for y in (0.0, 0.625):\n        box(\"Wheelhouse upright\", (x, y, 1.28),\n            (0.067, 0.071, 0.665), walnut, bevel=0.009)\n\n    box(\"Side window sill\", (x, -0.01, 0.975),\n        (0.073, 1.31, 0.075), walnut, bevel=0.008)\n    box(\"Side window header\", (x, 0.07, 1.585),\n        (0.073, 1.18, 0.075), walnut, bevel=0.008)\n\n# Rear glazing and central frame.\nfor side in (-1, 1):\n    box(\"Aft wheelhouse glass\", (side * 0.28, 0.625, 1.276),\n        (0.50, 0.022, 0.565), glass)\n\nbox(\"Aft mullion\", (0, 0.632, 1.28),\n    (0.065, 0.069, 0.65), walnut, bevel=0.009)\n\nbox(\"Cabin roof trim\", (0, 0.06, 1.635),\n    (1.43, 1.54, 0.115), navy, bevel=0.035)\nbox(\"Cabin roof\", (0, 0.06, 1.709),\n    (1.37, 1.48, 0.075), cream, bevel=0.027)\n\nfor side in (-1, 1):\n    beam(\"Roof grab rail\", (side * 0.48, -0.30, 1.86),\n         (side * 0.48, 0.40, 1.86), 0.020, brass)\n\n    for y in (-0.30, 0.40):\n        beam(\"Grab rail support\", (side * 0.48, y, 1.74),\n             (side * 0.48, y, 1.86), 0.016, brass)\n\n# Navigation lights: looking forward along -Y, port is +X.\nfor x, light_mat, label in (\n    (0.605, port_light, \"Port red\"),\n    (-0.605, starboard_light, \"Starboard green\")\n):\n    cylinder(label + \" mounting\", (x, -0.49, 1.773),\n             0.084, 0.066, brass, 12)\n    ellipsoid(label + \" lens\", (x, -0.49, 1.841),\n              (0.069, 0.069, 0.085), light_mat)\n\n# Interior console, dials and wooden helm.\nbox(\"Helm dashboard\", (0, -0.405, 0.983),\n    (0.77, 0.19, 0.135), walnut, bevel=0.025)\n\nfor x in (-0.145, 0.145):\n    cylinder(\"Instrument bezel\", (x, -0.301, 1.015),\n             0.069, 0.029, brass, 16, (pi / 2, 0, 0))\n    cylinder(\"Instrument dial\", (x, -0.28, 1.015),\n             0.050, 0.018, instrument, 16, (pi / 2, 0, 0))\n\nwheel_center = Vector((0, -0.205, 1.198))\n\nbeam(\"Helm shaft\", (0, -0.40, 1.08), wheel_center,\n     0.044, brass, 12)\n\ntorus(\"Brass helm wheel\", wheel_center, 0.205, 0.024,\n      brass, (pi / 2, 0, 0), 32, 8)\n\nfor i in range(6):\n    a = tau * i / 6\n    end = wheel_center + Vector((0.242 * cos(a), 0, 0.242 * sin(a)))\n    beam(\"Helm spoke\", wheel_center, end, 0.014, brass)\n    ellipsoid(\"Helm handle\", end, (0.024, 0.023, 0.026), walnut)\n\ncylinder(\"Helm hub\", wheel_center, 0.051, 0.065,\n         brass, 16, (pi / 2, 0, 0))\n\nbox(\"Captain seat\", (0, 0.265, 0.985), (0.43, 0.32, 0.10),\n    walnut, bevel=0.03)\nbox(\"Captain backrest\", (0, 0.405, 1.14), (0.43, 0.09, 0.32),\n    crimson, bevel=0.027)\n\n\n# ---------------------------------------------------------------------------\n# Funnel, bow lantern and deck fittings\n# ---------------------------------------------------------------------------\n\ncylinder(\"Funnel foot\", (0, 0.975, 0.56), 0.224, 0.19, iron, 20)\ncone(\"Brass smokestack\", (0, 0.975, 1.245),\n     0.173, 0.139, 1.32, brass, 20, smooth=True)\n\nfor z, r in ((0.74, 0.177), (1.36, 0.161), (1.78, 0.15)):\n    cylinder(\"Funnel iron band\", (0, 0.975, z), r + 0.014, 0.07, iron, 20)\n\ncone(\"Stack crown\", (0, 0.975, 1.941),\n     0.152, 0.192, 0.15, iron, 20)\ncylinder(\"Funnel lip\", (0, 0.975, 2.027), 0.205, 0.041, brass, 20)\ncylinder(\"Funnel opening\", (0, 0.975, 2.052), 0.143, 0.015, iron, 20)\n\n# Bow lantern swings about its mounting pin.\ncylinder(\"Bow lamp base\", (0, -1.335, 0.548), 0.112, 0.17, brass, 16)\n\nlantern = empty(\"Boat_BowLantern\", (0, -1.335, 0.626), motion)\n\ncylinder(\"Lantern lower rim\", (0, 0, 0.025),\n         0.135, 0.054, brass, 12, parent=lantern)\ncylinder(\"Lantern warm glass\", (0, 0, 0.165),\n         0.101, 0.235, lamp, 12, parent=lantern)\ncone(\"Lantern brass cap\", (0, 0, 0.327),\n     0.151, 0.065, 0.10, brass, 12, parent=lantern)\n\nfor i in range(4):\n    a = tau * i / 4 + pi / 4\n    cylinder(\"Lantern cage\",\n             (0.114 * cos(a), 0.114 * sin(a), 0.167),\n             0.011, 0.255, brass, 6, parent=lantern)\n\ntorus(\"Lantern carrying ring\", (0, 0, 0.414), 0.062, 0.012,\n      brass, (pi / 2, 0, 0), 20, 6, lantern)\n\nempty(\"BowSocket\", (0, -0.19, 0.185), lantern)\n\n# Stern cleat.\ncylinder(\"Stern cleat foot\", (0.355, 1.225, 0.505),\n         0.11, 0.09, brass, 12)\ncylinder(\"Stern cleat body\", (0.355, 1.225, 0.588),\n         0.055, 0.12, iron, 12)\nbeam(\"Stern cleat horns\", (0.205, 1.225, 0.657),\n     (0.505, 1.225, 0.657), 0.033, brass, 10)\n\nfor i in range(5):\n    torus(\"Stern rope coil\", (-0.385, 1.035, 0.482 + i * 0.006),\n          0.073 + i * 0.026, 0.014, rope, segments=24, sides=6)\n\nbeam(\"Loose rope end\", (-0.56, 1.035, 0.49),\n     (-0.61, 1.22, 0.49), 0.014, rope, 6)\n\n# Striped rescue ring on the starboard side.\ntorus(\"Life preserver\", (-0.652, 0.125, 0.905),\n      0.236, 0.060, [red, white], (0, pi / 2, 0),\n      segments=40, sides=10, striped=True)\n\ntorus(\"Life preserver grab rope\", (-0.652, 0.125, 0.905),\n      0.313, 0.011, rope, (0, pi / 2, 0), 40, 6)\n\nfor z in (0.67, 1.14):\n    box(\"Life ring bracket\", (-0.615, 0.125, z),\n        (0.105, 0.075, 0.08), brass, bevel=0.009)\n\n\n# ---------------------------------------------------------------------------\n# Rudder and animated propeller\n# ---------------------------------------------------------------------------\n\nbeam(\"Propeller shaft\", (0, 1.22, -0.224),\n     (0, 1.555, -0.224), 0.045, brass, 12)\n\nprop = empty(\"Boat_Propeller\", (0, 1.547, -0.224), motion)\n\ncylinder(\"Propeller boss\", (0, 0, 0), 0.065, 0.123,\n         brass, 16, (pi / 2, 0, 0), prop)\n\nfor i in range(3):\n    a = tau * i / 3\n\n    # Each blade has a local pitch and a radial sweep.\n    blade = empty(\"Propeller Blade Pivot %d\" % i, parent=prop)\n    blade.rotation_euler.y = a\n\n    ellipsoid(\"Brass propeller blade\", (0.024, 0, 0.115),\n              (0.056, 0.021, 0.094), brass,\n              (0.0, 0.22, 0.43), blade, 2)\n\ncylinder(\"Rudder stock\", (0, 1.665, -0.053),\n         0.032, 0.59, iron, 12)\nbox(\"Stern rudder\", (0, 1.676, -0.222),\n    (0.055, 0.126, 0.345), navy, bevel=0.018)\n\nbeam(\"Rudder tiller linkage\", (0, 1.40, 0.15),\n     (0, 1.665, 0.145), 0.025, brass)\n\n\n# ---------------------------------------------------------------------------\n# Gentle 60-frame animation\n# ---------------------------------------------------------------------------\n\n# Dense keys avoid relying on version-specific Action/F-Curve interfaces.\n# Frame 60 returns to the exact pose at frame 1.\nfor frame in range(1, 61):\n    phase = tau * (frame - 1) / 59\n\n    motion.location.z = 0.014 * sin(phase)\n    motion.rotation_euler.x = 0.008 * sin(phase)\n    motion.rotation_euler.y = 0.015 * sin(phase * 2)\n\n    motion.keyframe_insert(data_path=\"location\", index=2, frame=frame)\n    motion.keyframe_insert(data_path=\"rotation_euler\", index=0, frame=frame)\n    motion.keyframe_insert(data_path=\"rotation_euler\", index=1, frame=frame)\n\n    prop.rotation_euler.y = -2.0 * phase\n    prop.keyframe_insert(data_path=\"rotation_euler\", index=1, frame=frame)\n\n    lantern.rotation_euler.y = 0.037 * sin(phase * 2)\n    lantern.keyframe_insert(data_path=\"rotation_euler\", index=1, frame=frame)\n\nfor ob, name in (\n    (motion, \"Courier_HullLife\"),\n    (prop, \"Courier_PropellerSpin\"),\n    (lantern, \"Courier_LanternSway\")\n):\n    if ob.animation_data and ob.animation_data.action:\n        ob.animation_data.action.name = name\n\nscene.frame_set(1)\nbpy.context.view_layer.update()\n\n\n# ---------------------------------------------------------------------------\n# Save native Blender file and export glTF\n# ---------------------------------------------------------------------------\n\ndef export_glb(path, use_sel=False):\n    if use_sel and not bpy.context.selected_objects:\n        raise RuntimeError(\"No objects selected for GLB export\")\n\n    removed = []\n\n    try:\n        for tree, source, destination in procedural_links:\n            for link in list(destination.links):\n                tree.links.remove(link)\n            removed.append((tree, source, destination))\n\n        # Standard Blender Y-up conversion is (x, z, -y).\n        # This export-only rotation converts the -Y-designed bow into -Z.\n        heading.rotation_euler.z = pi\n        bpy.context.view_layer.update()\n\n        options = {\n            \"export_animations\": True,\n            \"export_frame_range\": True,\n            \"export_force_sampling\": True,\n            \"export_extras\": True,\n        }\n\n        # Merge active actions into one synchronized clip where supported.\n        try:\n            properties = bpy.ops.export_scene.gltf.get_rna_type().properties\n            prop_rna = properties.get(\"export_animation_mode\")\n            if prop_rna:\n                modes = {item.identifier for item in prop_rna.enum_items}\n                if \"ACTIVE_ACTIONS\" in modes:\n                    options[\"export_animation_mode\"] = \"ACTIVE_ACTIONS\"\n        except (AttributeError, TypeError, RuntimeError):\n            pass\n\n        result = bpy.ops.export_scene.gltf(\n            filepath=str(path),\n            export_format='GLB',\n            export_apply=True,\n            export_yup=True,\n            export_materials='EXPORT',\n            use_selection=use_sel,\n            **options\n        )\n\n        if 'FINISHED' not in result or not path.is_file():\n            raise RuntimeError(f\"Failed to export {path}\")\n\n    finally:\n        heading.rotation_euler.z = 0.0\n        for tree, source, destination in removed:\n            tree.links.new(source, destination)\n        bpy.context.view_layer.update()\n\n\nblend_path = BLEND / \"courier_boat.blend\"\nglb_path = EXPORT / \"courier_boat.glb\"\n\nbpy.ops.wm.save_as_mainfile(filepath=str(blend_path))\nexport_glb(glb_path)\n\nprint(f\"Courier boat saved: {blend_path}\")\nprint(f\"Courier boat exported: {glb_path}\")\n```\n=== END FILE ===\n\n=== FILE: blender/scripts/build_harbor_props.py ===\n```python\n\"\"\"Build the cargo crate, bell buoy and reef hazard prefab library.\n\nRun:\n    blender -b --python blender/scripts/build_harbor_props.py\n\"\"\"\n\nfrom pathlib import Path\nfrom math import sin, cos, pi, tau\nimport random\n\nimport bpy\nimport bmesh\nfrom mathutils import Vector\n\n\nROOT = Path(__file__).resolve().parents[2]\nBLEND = ROOT / \"blend\"\nEXPORT = ROOT / \"exports\"\n\nfor directory in (BLEND, EXPORT):\n    directory.mkdir(parents=True, exist_ok=True)\n\nbpy.ops.wm.read_factory_settings(use_empty=True)\n\nscene = bpy.context.scene or bpy.data.scenes.new(\"Harbor Props\")\nif bpy.context.window:\n    bpy.context.window.scene = scene\n\nscene.name = \"Astra Harbor - Prop Library\"\nscene.world = scene.world or bpy.data.worlds.new(\"Prop World\")\nscene.unit_settings.system = 'METRIC'\nscene.unit_settings.scale_length = 1.0\n\nrng = random.Random(15026)\n\nprocedural_links = []\nprefabs = {}\nC = None\nP = None\n\n\n# ---------------------------------------------------------------------------\n# Procedural materials\n# ---------------------------------------------------------------------------\n\ndef rgba(hex_color):\n    h = hex_color.lstrip(\"#\")\n\n    def convert(v):\n        v /= 255.0\n        return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4\n\n    return tuple(convert(int(h[i:i + 2], 16)) for i in (0, 2, 4)) + (1.0,)\n\n\ndef set_bsdf_input(bsdf, name, value):\n    if name in bsdf.inputs:\n        bsdf.inputs[name].default_value = value\n\n\ndef material(name, color, rough=0.64, metal=0.0, noise=0.0, emission=0.0):\n    mat = bpy.data.materials.new(name)\n    mat.use_nodes = True\n\n    value = rgba(color)\n    mat.diffuse_color = value\n\n    tree = mat.node_tree\n    nodes = tree.nodes\n    links = tree.links\n\n    bsdf = nodes.get(\"Principled BSDF\")\n    if bsdf is None:\n        bsdf = nodes.new(\"ShaderNodeBsdfPrincipled\")\n        output = nodes.get(\"Material Output\") or nodes.new(\"ShaderNodeOutputMaterial\")\n        links.new(bsdf.outputs[\"BSDF\"], output.inputs[\"Surface\"])\n\n    set_bsdf_input(bsdf, \"Base Color\", value)\n    set_bsdf_input(bsdf, \"Roughness\", rough)\n    set_bsdf_input(bsdf, \"Metallic\", metal)\n    set_bsdf_input(bsdf, \"IOR\", 1.46)\n    set_bsdf_input(bsdf, \"Specular IOR Level\", 0.39)\n\n    if emission:\n        set_bsdf_input(bsdf, \"Emission Color\", value)\n        set_bsdf_input(bsdf, \"Emission Strength\", emission)\n\n    if noise:\n        coord = nodes.new(\"ShaderNodeTexCoord\")\n        coord.location = (-620, 0)\n\n        tex = nodes.new(\"ShaderNodeTexNoise\")\n        tex.location = (-425, 0)\n        tex.inputs[\"Scale\"].default_value = noise\n        tex.inputs[\"Detail\"].default_value = 3.3\n        tex.inputs[\"Roughness\"].default_value = 0.65\n        links.new(coord.outputs[\"Object\"], tex.inputs[\"Vector\"])\n\n        mix = nodes.new(\"ShaderNodeMix\")\n        mix.data_type = 'RGBA'\n        mix.location = (-190, 75)\n\n        mix.inputs[6].default_value = tuple(c * 0.57 for c in value[:3]) + (1.0,)\n        mix.inputs[7].default_value = tuple(\n            min(1.0, c * 1.43) for c in value[:3]\n        ) + (1.0,)\n\n        links.new(tex.outputs[\"Fac\"], mix.inputs[0])\n        links.new(mix.outputs[2], bsdf.inputs[\"Base Color\"])\n        procedural_links.append((tree, mix.outputs[2], bsdf.inputs[\"Base Color\"]))\n\n    return mat\n\n\noak = material(\"Props | oak\", \"91603D\", 0.74, noise=5.5)\nhoney = material(\"Props | honey timber\", \"C28D54\", 0.69, noise=5.0)\npine = material(\"Props | pale timber\", \"D2A56A\", 0.72, noise=4.6)\ndarkwood = material(\"Props | crate frame\", \"67432D\", 0.78, noise=5.2)\niron = material(\"Props | forged iron\", \"26323C\", 0.43, 0.78, noise=6.0)\nbrass = material(\"Props | ship brass\", \"DAA447\", 0.27, 0.83, noise=5.0)\nrope = material(\"Props | hemp\", \"D9B681\", 0.88, noise=10.0)\nred = material(\"Props | safety red\", \"C53D34\", 0.46, 0.28, noise=5.0)\nwhite = material(\"Props | safety white\", \"EEE9D6\", 0.51, 0.21, noise=5.0)\nrubber = material(\"Props | pontoon fender\", \"25343C\", 0.72)\namber = material(\"Props | amber crystal\", \"FFAD31\", 0.23, emission=5.8)\nbeacon = material(\"Props | buoy lantern\", \"FF6748\", 0.20, emission=7.6)\nbasalt = material(\"Props | basalt\", \"293845\", 0.90, noise=4.4)\nbasalt2 = material(\"Props | basalt blue\", \"3D5060\", 0.89, noise=5.7)\nbasalt3 = material(\"Props | basalt facets\", \"50616B\", 0.91, noise=5.1)\nwetstone = material(\"Props | wet basalt\", \"1E333B\", 0.43, noise=5.0)\nshell = material(\"Props | shell ivory\", \"DBC7A2\", 0.91, noise=9.0)\nfoam = material(\"Props | reef foam\", \"CBEFE4\", 0.53, emission=0.15)\nfoam_blue = material(\"Props | reef wake\", \"7BCBC9\", 0.48, emission=0.09)\n\n\n# ---------------------------------------------------------------------------\n# Mesh and prefab helpers\n# ---------------------------------------------------------------------------\n\ndef begin_prefab(name, inspection_x):\n    global C, P\n\n    C = bpy.data.collections.new(name)\n    scene.collection.children.link(C)\n\n    P = bpy.data.objects.new(name, None)\n    C.objects.link(P)\n    P.empty_display_type = 'PLAIN_AXES'\n    P.empty_display_size = 0.23\n    P.location = (inspection_x, 0, 0)\n    P[\"prefab_name\"] = name\n\n    prefabs[name] = (C, P)\n    return P\n\n\ndef finish(name, bm, mats, position=(0, 0, 0), rotation=(0, 0, 0)):\n    mesh = bpy.data.meshes.new(name + \" Mesh\")\n    if not isinstance(mats, (list, tuple)):\n        mats = [mats]\n\n    for mat in mats:\n        mesh.materials.append(mat)\n\n    bm.normal_update()\n    bm.to_mesh(mesh)\n    bm.free()\n    mesh.update()\n\n    ob = bpy.data.objects.new(name, mesh)\n    C.objects.link(ob)\n    ob.parent = P\n    ob.location = position\n    ob.rotation_euler = rotation\n    return ob\n\n\ndef box(name, position, dimensions, mat, rotation=(0, 0, 0), bevel=0.0):\n    bm = bmesh.new()\n    bmesh.ops.create_cube(bm, size=1.0)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(dimensions))\n\n    if bevel:\n        bm.normal_update()\n        bmesh.ops.bevel(\n            bm, geom=list(bm.edges),\n            offset=min(bevel, min(dimensions) * 0.23),\n            segments=1, profile=0.5, affect='EDGES'\n        )\n\n    return finish(name, bm, mat, position, rotation)\n\n\ndef cone(name, position, r0, r1, height, mat, count=16,\n         rotation=(0, 0, 0), smooth=False):\n    bm = bmesh.new()\n    bmesh.ops.create_cone(\n        bm, cap_ends=True, cap_tris=False, segments=count,\n        radius1=r0, radius2=r1, depth=height\n    )\n\n    if smooth:\n        for face in bm.faces:\n            face.smooth = len(face.verts) == 4\n\n    return finish(name, bm, mat, position, rotation)\n\n\ndef cylinder(name, position, radius, height, mat, count=16,\n             rotation=(0, 0, 0)):\n    return cone(name, position, radius, radius, height, mat,\n                count, rotation, True)\n\n\ndef beam(name, start, end, radius, mat, count=8):\n    start, end = Vector(start), Vector(end)\n    d = end - start\n    return cylinder(name, (start + end) / 2, radius, d.length,\n                    mat, count, d.to_track_quat('Z', 'Y').to_euler())\n\n\ndef block_beam(name, start, end, width, depth, mat):\n    start, end = Vector(start), Vector(end)\n    d = end - start\n    return box(name, (start + end) / 2, (width, depth, d.length),\n               mat, d.to_track_quat('Z', 'Y').to_euler(), 0.009)\n\n\ndef ellipsoid(name, position, dimensions, mat, subdivisions=2):\n    bm = bmesh.new()\n    bmesh.ops.create_icosphere(bm, subdivisions=subdivisions, radius=1.0)\n    bmesh.ops.scale(bm, verts=list(bm.verts), vec=Vector(dimensions))\n    return finish(name, bm, mat, position)\n\n\ndef torus(name, position, major, minor, mat, rotation=(0, 0, 0),\n          segments=32, sides=8):\n    bm = bmesh.new()\n    vertices = []\n\n    for i in range(segments):\n        a = tau * i / segments\n        row = []\n        for j in range(sides):\n            b = tau * j / sides\n            r = major + minor * cos(b)\n            row.append(bm.verts.new((r * cos(a), r * sin(a), minor * sin(b))))\n        vertices.append(row)\n\n    for i in range(segments):\n        for j in range(sides):\n            face = bm.faces.new((\n                vertices[i][j],\n                vertices[(i + 1) % segments][j],\n                vertices[(i + 1) % segments][(j + 1) % sides],\n                vertices[i][(j + 1) % sides]\n            ))\n            face.smooth = True\n\n    return finish(name, bm, mat, position, rotation)\n\n\n# ---------------------------------------------------------------------------\n# Slatted cargo crate\n# ---------------------------------------------------------------------------\n\ncrate_root = begin_prefab(\"Prop_CargoCrate\", -3.35)\ncrate_root[\"half_height\"] = 0.44\ncrate_root[\"floating_waterline\"] = 0.0\n\nbox(\"Crate core\", (0, 0, 0), (0.854, 0.754, 0.75),\n    oak, bevel=0.018)\n\n# Slats on front and rear faces.\nfor side in (-1, 1):\n    for i in range(6):\n        x = (i - 2.5) * 0.141\n        box(\"Crate face slat\", (x, side * 0.394, 0),\n            (0.134, 0.051, 0.731),\n            honey if i % 2 else pine, bevel=0.008)\n\n# Slats on narrow sides.\nfor side in (-1, 1):\n    for i in range(5):\n        y = (i - 2) * 0.145\n        box(\"Crate side slat\", (side * 0.445, y, 0),\n            (0.048, 0.137, 0.73),\n            honey if i % 2 else pine, bevel=0.007)\n\n# Lid and base boards.\nfor i in range(6):\n    x = (i - 2.5) * 0.14\n    box(\"Crate lid board\", (x, 0, 0.391),\n        (0.134, 0.774, 0.061), honey if i % 2 else pine, bevel=0.007)\n    box(\"Crate bottom board\", (x, 0, -0.392),\n        (0.134, 0.774, 0.065), oak, bevel=0.007)\n\nfor z in (-0.372, 0.372):\n    for y in (-0.414, 0.414):\n        box(\"Crate horizontal rail\", (0, y, z),\n            (0.984, 0.085, 0.129), darkwood, bevel=0.014)\n\n    for x in (-0.458, 0.458):\n        box(\"Crate end rail\", (x, 0, z),\n            (0.086, 0.795, 0.129), darkwood, bevel=0.013)\n\nfor sx in (-1, 1):\n    for sy in (-1, 1):\n        box(\"Crate corner timber\", (sx * 0.434, sy * 0.388, 0),\n            (0.104, 0.103, 0.795), darkwood, bevel=0.012)\n\n        for sz in (-1, 1):\n            z = sz * 0.354\n\n            box(\"Crate iron corner plate\",\n                (sx * 0.412, sy * 0.465, z),\n                (0.158, 0.035, 0.161), iron, bevel=0.009)\n\n            box(\"Crate brass corner return\",\n                (sx * 0.511, sy * 0.377, z),\n                (0.032, 0.170, 0.158), brass, bevel=0.007)\n\n            for offset in (-0.038, 0.038):\n                cylinder(\"Crate rivet\",\n                         (sx * 0.415 + offset, sy * 0.487, z),\n                         0.015, 0.025, brass, 8, (pi / 2, 0, 0))\n\n# Diagonal braces.\nfor side in (-1, 1):\n    block_beam(\"Crate diagonal brace\",\n               (-0.354, side * 0.438, -0.289),\n               (0.354, side * 0.438, 0.289),\n               0.077, 0.057, oak)\n\n# Hanging rope handles on both ends.\nfor side in (-1, 1):\n    points = []\n    for i in range(13):\n        t = i / 12\n        points.append((\n            side * (0.505 + 0.071 * sin(pi * t)),\n            -0.205 + 0.410 * t,\n            0.137 - 0.166 * sin(pi * t)\n        ))\n\n    for a, b in zip(points[:-1], points[1:]):\n        beam(\"Crate rope handle\", a, b, 0.023, rope, 8)\n\n    for y in (-0.205, 0.205):\n        cylinder(\"Rope ferrule\", (side * 0.493, y, 0.137),\n                 0.052, 0.067, brass, 12, (0, pi / 2, 0))\n\n# Small glowing cargo seal.\ncylinder(\"Seal mounting plate\", (0, 0, 0.438), 0.187, 0.045, iron, 12)\ncylinder(\"Seal brass bezel\", (0, 0, 0.474), 0.150, 0.052, brass, 12)\ncone(\"Amber seal base\", (0, 0, 0.552), 0.113, 0.132, 0.115, amber, 8)\ncone(\"Amber crystal crown\", (0, 0, 0.661), 0.132, 0.015, 0.103, amber, 8)\n\nfor i in range(4):\n    a = tau * i / 4 + pi / 4\n    beam(\"Crystal mounting prong\",\n         (0.147 * cos(a), 0.147 * sin(a), 0.477),\n         (0.123 * cos(a), 0.123 * sin(a), 0.587),\n         0.014, brass, 6)\n\n\n# ---------------------------------------------------------------------------\n# Floating maritime bell buoy\n# ---------------------------------------------------------------------------\n\nbuoy_root = begin_prefab(\"Prop_BellBuoy\", 0.0)\nbuoy_root[\"waterline_z\"] = 0.0\nbuoy_root[\"beacon_height\"] = 2.51\n\ncone(\"Buoy underwater hull\", (0, 0, -0.211),\n     0.46, 0.765, 0.418, iron, 28)\ncone(\"Buoy lower red band\", (0, 0, 0.040),\n     0.765, 0.795, 0.105, red, 28)\ncone(\"Buoy white stripe\", (0, 0, 0.154),\n     0.795, 0.764, 0.124, white, 28)\ncone(\"Buoy upper red band\", (0, 0, 0.277),\n     0.764, 0.625, 0.123, red, 28)\n\ntorus(\"Buoy rubber fender\", (0, 0, 0.013),\n      0.775, 0.049, rubber, segments=36)\ncylinder(\"Buoy crown deck\", (0, 0, 0.358),\n         0.645, 0.063, iron, 24)\ncylinder(\"Buoy deck paint\", (0, 0, 0.401),\n         0.60, 0.033, red, 24)\n\nfor i in range(16):\n    a = tau * i / 16\n    cylinder(\"Buoy deck fastener\", (0.538 * cos(a), 0.538 * sin(a), 0.43),\n             0.022, 0.027, brass, 8)\n\n# Four tapered posts, with crossed lower lattice and upper framing.\ncorners = [(-1, -1), (1, -1), (1, 1), (-1, 1)]\n\n\ndef tower_corner(signs, t):\n    sx, sy = signs\n    half = 0.375 * (1 - t) + 0.190 * t\n    return Vector((sx * half, sy * half, 0.418 + 1.745 * t))\n\n\nfor signs in corners:\n    beam(\"Buoy tower post\", tower_corner(signs, 0),\n         tower_corner(signs, 1), 0.037, red, 8)\n    beam(\"Buoy white upper post\", tower_corner(signs, 0.72),\n         tower_corner(signs, 0.95), 0.040, white, 8)\n\nfor i in range(4):\n    a, b = corners[i], corners[(i + 1) % 4]\n\n    beam(\"Lattice diagonal A\", tower_corner(a, 0.035),\n         tower_corner(b, 0.345), 0.022, iron)\n    beam(\"Lattice diagonal B\", tower_corner(b, 0.035),\n         tower_corner(a, 0.345), 0.022, iron)\n\n    for t in (0.35, 0.92, 1.0):\n        beam(\"Buoy horizontal frame\", tower_corner(a, t),\n             tower_corner(b, t), 0.029, white if t == 0.92 else red)\n\ncylinder(\"Buoy upper platform\", (0, 0, 2.181), 0.307, 0.071, iron, 16)\ncylinder(\"Buoy platform rim\", (0, 0, 2.226), 0.318, 0.030, brass, 16)\n\n# Suspended bell and clapper.\nbeam(\"Bell hanging rod\", (0, 0, 2.155), (0, 0, 1.792), 0.024, brass)\ntorus(\"Bell hanger ring\", (0, 0, 1.806),\n      0.072, 0.017, brass, (pi / 2, 0, 0), 20, 6)\n\nbell_profile = [\n    (0.305, 1.183),\n    (0.273, 1.245),\n    (0.220, 1.315),\n    (0.190, 1.461),\n    (0.169, 1.595),\n    (0.122, 1.694),\n    (0.054, 1.732),\n]\n\nfor i in range(len(bell_profile) - 1):\n    r0, z0 = bell_profile[i]\n    r1, z1 = bell_profile[i + 1]\n    cone(\"Bell cast brass\", (0, 0, (z0 + z1) / 2),\n         r0, r1, z1 - z0, brass, 24, smooth=True)\n\ntorus(\"Bell lip\", (0, 0, 1.188), 0.295, 0.022, brass)\nbeam(\"Bell clapper stem\", (0, 0, 1.275), (0, 0, 1.101), 0.018, iron)\nellipsoid(\"Bell clapper\", (0, 0, 1.095), (0.055, 0.055, 0.067), brass)\n\n# Beacon lantern.\ncylinder(\"Buoy beacon pedestal\", (0, 0, 2.300),\n         0.161, 0.115, red, 16)\ncylinder(\"Buoy beacon glass\", (0, 0, 2.478),\n         0.124, 0.251, beacon, 16)\ncone(\"Buoy lantern cap\", (0, 0, 2.651),\n     0.175, 0.072, 0.106, iron, 16)\nellipsoid(\"Buoy cap finial\", (0, 0, 2.725),\n          (0.044, 0.044, 0.062), brass)\n\nfor i in range(4):\n    a = tau * i / 4 + pi / 4\n    cylinder(\"Buoy beacon guard\", (0.136 * cos(a), 0.136 * sin(a), 2.483),\n             0.012, 0.265, brass, 6)\n\n\n# ---------------------------------------------------------------------------\n# Jagged reef hazard\n# ---------------------------------------------------------------------------\n\nreef_root = begin_prefab(\"Prop_ReefHazard\", 4.15)\nreef_root[\"waterline_z\"] = 0.0\nreef_root[\"hazard_radius\"] = 2.17\n\nreef_materials = [wetstone, basalt, basalt2, basalt3]\n\n\ndef sea_stack(index, x, y, radius, height, lean_x, lean_y):\n    bm = bmesh.new()\n    count = 7 + index % 3\n    angles = [tau * i / count + rng.uniform(-0.085, 0.085)\n              for i in range(count)]\n    factors = [rng.uniform(0.82, 1.16) for _ in range(count)]\n\n    profile = [\n        (-0.39, 1.04, 0.0),\n        (0.045, 1.00, 0.04),\n        (height * 0.41, 0.84, 0.34),\n        (height * 0.77, 0.65, 0.74),\n        (height, 0.34, 1.0),\n    ]\n\n    rings = []\n    for k, (z, scale, lean) in enumerate(profile):\n        row = []\n        for i, a in enumerate(angles):\n            radial = radius * factors[i] * scale\n            zz = z\n\n            if k == len(profile) - 1:\n                zz += height * rng.uniform(-0.17, 0.10)\n            elif k in (2, 3):\n                zz += height * rng.uniform(-0.035, 0.035)\n\n            row.append(bm.verts.new((\n                x + radial * cos(a) + lean_x * lean,\n                y + radial * sin(a) + lean_y * lean,\n                zz\n            )))\n        rings.append(row)\n\n    for k in range(len(rings) - 1):\n        for i in range(count):\n            j = (i + 1) % count\n            face = bm.faces.new((\n                rings[k][i], rings[k][j],\n                rings[k + 1][j], rings[k + 1][i]\n            ))\n            face.material_index = 0 if k == 0 else rng.choice((1, 1, 2, 2, 3))\n\n    top = bm.faces.new(rings[-1])\n    top.material_index = 3\n    bm.faces.new(list(reversed(rings[0]))).material_index = 0\n\n    bmesh.ops.triangulate(bm, faces=[top])\n\n    # Place barnacles directly on the lower exposed faces.\n    shell_points = []\n\n    for k in range(8):\n        i = rng.randrange(count)\n        j = (i + 1) % count\n\n        t = rng.uniform(0.13, 0.87)\n        u = rng.uniform(0.08, 0.38)\n\n        lower = rings[1][i].co.lerp(rings[1][j].co, t)\n        upper = rings[2][i].co.lerp(rings[2][j].co, t)\n        point = lower.lerp(upper, u)\n\n        normal = Vector((point.x - x, point.y - y, 0.15)).normalized()\n        shell_points.append((point.copy(), normal))\n\n    finish(\"Reef stack %02d\" % index, bm, reef_materials)\n\n    for point, normal in shell_points:\n        size = rng.uniform(0.027, 0.060)\n        cone(\"Barnacle\", point + normal * 0.010,\n             size, size * 0.63, size * 0.76, shell, 7,\n             normal.to_track_quat('Z', 'Y').to_euler())\n\n\nsea_stack(1, -0.28, 0.07, 0.79, 2.43, -0.25, 0.13)\nsea_stack(2, 0.50, 0.31, 0.61, 1.62, 0.24, 0.12)\nsea_stack(3, -0.76, -0.51, 0.48, 1.06, -0.11, -0.17)\nsea_stack(4, 0.62, -0.54, 0.53, 1.17, 0.13, -0.10)\nsea_stack(5, -0.75, 0.68, 0.42, 0.93, -0.17, 0.11)\nsea_stack(6, 1.07, 0.04, 0.33, 0.67, 0.09, 0.03)\n\n# Curved warning foam arcs, with varying widths and tapered ends.\ndef warning_arc(name, a0, span, radius, width, mat, phase):\n    bm = bmesh.new()\n    rows = []\n    count = 42\n\n    for i in range(count + 1):\n        t = i / count\n        a = a0 + span * t\n\n        r = (\n            radius\n            + 0.070 * sin(4 * a + phase)\n            + 0.037 * sin(9 * a + phase)\n            + 0.135 * (t - 0.5)\n        )\n\n        half_width = width * (0.12 + 0.88 * sin(pi * t))\n        z = 0.032 + 0.008 * sin(6 * a + phase)\n\n        rows.append((\n            bm.verts.new(((r - half_width) * cos(a),\n                          (r - half_width) * sin(a), z)),\n            bm.verts.new(((r + half_width) * cos(a),\n                          (r + half_width) * sin(a), z))\n        ))\n\n    for i in range(count):\n        bm.faces.new((\n            rows[i][0], rows[i][1],\n            rows[i + 1][1], rows[i + 1][0]\n        ))\n\n    finish(name, bm, mat)\n\n\nfor i in range(3):\n    a = tau * i / 3\n    warning_arc(\"Reef whitewater\", a, 1.93, 1.63, 0.100, foam, i * 0.7)\n    warning_arc(\"Reef wake\", a + 0.22, 1.60, 1.97, 0.045, foam_blue, i)\n\n# Small detached foam flecks.\nfor i in range(20):\n    a = rng.uniform(0, tau)\n    r = rng.uniform(1.68, 2.08)\n    ellipsoid(\"Foam fleck\", (r * cos(a), r * sin(a), 0.035),\n              (rng.uniform(0.045, 0.13), 0.051, 0.015), foam, 1)\n\n\n# ---------------------------------------------------------------------------\n# Inspector layout and individual centered exports\n# ---------------------------------------------------------------------------\n\nbpy.context.view_layer.update()\n\n\ndef select_prefab(collection, root):\n    for ob in bpy.context.view_layer.objects:\n        ob.select_set(False)\n\n    objects = list(collection.objects)\n\n    for ob in objects:\n        ob.select_set(True)\n\n    bpy.context.view_layer.objects.active = root\n    bpy.context.view_layer.update()\n\n    selected = set(bpy.context.selected_objects)\n    expected = set(objects)\n\n    if selected != expected:\n        raise RuntimeError(\n            f\"Selection mismatch for {collection.name}: \"\n            f\"expected {len(expected)}, got {len(selected)}\"\n        )\n\n\ndef export_glb(path, use_sel=False):\n    if use_sel and not bpy.context.selected_objects:\n        raise RuntimeError(\"Selection export attempted with empty selection\")\n\n    result = bpy.ops.export_scene.gltf(\n        filepath=str(path),\n        export_format='GLB',\n        export_apply=True,\n        export_yup=True,\n        export_materials='EXPORT',\n        use_selection=use_sel,\n        export_extras=True,\n        export_animations=False\n    )\n\n    if 'FINISHED' not in result or not path.is_file():\n        raise RuntimeError(f\"Failed to export {path}\")\n\n    print(f\"Exported {path}\")\n\n\nblend_path = BLEND / \"harbor_props.blend\"\nbpy.ops.wm.save_as_mainfile(filepath=str(blend_path))\n\nexports = {\n    \"Prop_CargoCrate\": \"prop_crate.glb\",\n    \"Prop_BellBuoy\": \"prop_buoy.glb\",\n    \"Prop_ReefHazard\": \"prop_reef.glb\",\n}\n\nremoved = []\n\ntry:\n    # Preserve full procedural materials in the saved .blend.\n    # Export using compatible constant PBR base-color fallbacks.\n    for tree, source, destination in procedural_links:\n        for link in list(destination.links):\n            tree.links.remove(link)\n        removed.append((tree, source, destination))\n\n    bpy.context.view_layer.update()\n\n    export_glb(EXPORT / \"harbor_props.glb\", use_sel=False)\n\n    for prefab_name, filename in exports.items():\n        collection, root = prefabs[prefab_name]\n        original_location = root.location.copy()\n\n        try:\n            root.location = (0, 0, 0)\n            bpy.context.view_layer.update()\n            select_prefab(collection, root)\n\n            if root.matrix_world.translation.length > 0.00001:\n                raise RuntimeError(f\"{prefab_name} was not centered at origin\")\n\n            export_glb(EXPORT / filename, use_sel=True)\n\n        finally:\n            root.location = original_location\n            bpy.context.view_layer.update()\n\nfinally:\n    for tree, source, destination in removed:\n        tree.links.new(source, destination)\n\n    for ob in bpy.context.view_layer.objects:\n        ob.select_set(False)\n\n    bpy.context.view_layer.objects.active = None\n    bpy.context.view_layer.update()\n\nprint(f\"Harbor prop library saved: {blend_path}\")\nprint(\"All centered prefab exports completed.\")\n```\n=== END FILE ===\n\n=== FILE: blender/scripts/render_hero_scene.py ===\n```python\n\"\"\"Assemble and render Astra Harbor's golden-hour hero scene.\n\nRun after the three asset builders:\n\n    blender -b --python blender/scripts/render_hero_scene.py -- --mode stills\n    blender -b --python blender/scripts/render_hero_scene.py -- --mode turntable\n    blender -b --python blender/scripts/render_hero_scene.py -- --mode all\n\"\"\"\n\nfrom pathlib import Path\nfrom math import sin, cos, pi, tau, radians, atan2\nimport argparse\nimport sys\n\nimport bpy\nimport bmesh\nfrom mathutils import Vector\n\n\nROOT = Path(__file__).resolve().parents[2]\nBLEND = ROOT / \"blend\"\nRENDERS = ROOT / \"renders\"\nTURNTABLE = RENDERS / \"turntable\"\n\nfor directory in (BLEND, RENDERS, TURNTABLE):\n    directory.mkdir(parents=True, exist_ok=True)\n\n\ndef parse_args():\n    parser = argparse.ArgumentParser(description=\"Render Astra Harbor\")\n    parser.add_argument(\n        \"--mode\",\n        choices=(\"all\", \"stills\", \"turntable\"),\n        default=\"all\"\n    )\n\n    arguments = sys.argv[sys.argv.index(\"--\") + 1:] if \"--\" in sys.argv else []\n    return parser.parse_args(arguments)\n\n\nargs = parse_args()\n\nisland_path = BLEND / \"island_harbor.blend\"\nboat_path = BLEND / \"courier_boat.blend\"\nprops_path = BLEND / \"harbor_props.blend\"\n\nfor source in (island_path, boat_path, props_path):\n    if not source.is_file():\n        raise FileNotFoundError(\n            f\"Missing source asset: {source}. Run the asset builders first.\"\n        )\n\nbpy.ops.wm.read_factory_settings(use_empty=True)\n\nscene = bpy.context.scene or bpy.data.scenes.new(\"Astra Harbor Hero\")\nif bpy.context.window:\n    bpy.context.window.scene = scene\n\nscene.name = \"Astra Harbor - Golden Hour\"\nscene.world = scene.world or bpy.data.worlds.new(\"Twilight World\")\nscene.unit_settings.system = 'METRIC'\nscene.unit_settings.scale_length = 1.0\nscene.render.fps = 24\nscene.frame_start = 1\nscene.frame_end = 121\n\nscene.render.engine = 'CYCLES'\n\n\n# ---------------------------------------------------------------------------\n# Cycles configuration\n# ---------------------------------------------------------------------------\n\ndef enable_cycles_gpu():\n    scene.cycles.device = 'CPU'\n\n    try:\n        preferences = bpy.context.preferences.addons[\"cycles\"].preferences\n    except (KeyError, AttributeError, RuntimeError) as exc:\n        print(f\"Cycles preferences unavailable; using CPU: {exc}\")\n        return \"CPU\"\n\n    for backend in (\"OPTIX\", \"CUDA\", \"HIP\", \"ONEAPI\"):\n        try:\n            preferences.compute_device_type = backend\n\n            if hasattr(preferences, \"refresh_devices\"):\n                preferences.refresh_devices()\n            else:\n                preferences.get_devices()\n\n            devices = list(preferences.devices)\n            usable = [d for d in devices if d.type == backend]\n\n            if not usable:\n                continue\n\n            for device in devices:\n                device.use = device.type == backend\n\n            scene.cycles.device = 'GPU'\n\n            print(f\"Cycles backend: {backend}\")\n            for device in usable:\n                print(f\"  GPU: {device.name}\")\n\n            return backend\n\n        except Exception as exc:\n            print(f\"Skipping Cycles backend {backend}: {exc}\")\n\n    print(\"No supported GPU detected. Using Cycles CPU.\")\n    scene.cycles.device = 'CPU'\n    return \"CPU\"\n\n\ngpu_backend = enable_cycles_gpu()\n\nscene.cycles.samples = 64\nscene.cycles.use_adaptive_sampling = True\nscene.cycles.adaptive_threshold = 0.025\nscene.cycles.use_denoising = True\nscene.cycles.max_bounces = 7\nscene.cycles.diffuse_bounces = 3\nscene.cycles.glossy_bounces = 4\nscene.cycles.transparent_max_bounces = 10\nscene.cycles.sample_clamp_indirect = 5.0\n\ntry:\n    scene.cycles.denoiser = 'OPENIMAGEDENOISE'\nexcept (TypeError, ValueError, AttributeError):\n    print(\"Using the installed Cycles denoiser default.\")\n\nscene.render.resolution_percentage = 100\nscene.render.resolution_x = 1600\nscene.render.resolution_y = 900\nscene.render.image_settings.file_format = 'PNG'\nscene.render.image_settings.color_mode = 'RGB'\nscene.render.image_settings.color_depth = '8'\nscene.render.image_settings.compression = 15\nscene.render.film_transparent = False\nscene.render.use_file_extension = True\n\nif hasattr(scene.render, \"use_persistent_data\"):\n    scene.render.use_persistent_data = True\n\ntry:\n    scene.view_settings.view_transform = 'AgX'\n    scene.view_settings.look = 'AgX - Medium High Contrast'\nexcept (TypeError, ValueError):\n    pass\n\nscene.view_settings.exposure = 0.25\nscene.view_settings.gamma = 1.0\n\n\n# ---------------------------------------------------------------------------\n# Collection loading\n# ---------------------------------------------------------------------------\n\ndef append_collections(path, names, link_to_scene=True):\n    with bpy.data.libraries.load(str(path), link=False) as (source, target):\n        missing = [name for name in names if name not in source.collections]\n\n        if missing:\n            raise RuntimeError(\n                f\"{path.name} is missing collections: {', '.join(missing)}\"\n            )\n\n        target.collections = list(names)\n\n    result = {}\n\n    for name, collection in zip(names, target.collections):\n        if collection is None:\n            raise RuntimeError(f\"Could not append {name} from {path}\")\n\n        if link_to_scene:\n            scene.collection.children.link(collection)\n\n        result[name] = collection\n\n    bpy.context.view_layer.update()\n    return result\n\n\nisland = append_collections(\n    island_path,\n    [\"Terrain\", \"Lighthouse\", \"Pier\", \"Cottages\",\n     \"Foliage\", \"Ocean\", \"Markers\"]\n)\n\nboat_collection = append_collections(\n    boat_path, [\"CourierBoat\"]\n)[\"CourierBoat\"]\n\n# Prefab sources remain outside the visible scene hierarchy.\n# Their instances share the original meshes and materials.\nprefab_sources = append_collections(\n    props_path,\n    [\"Prop_CargoCrate\", \"Prop_BellBuoy\", \"Prop_ReefHazard\"],\n    link_to_scene=False\n)\n\n\ndef new_collection(name):\n    collection = bpy.data.collections.new(name)\n    scene.collection.children.link(collection)\n    return collection\n\n\ninstances = new_collection(\"Gameplay Props\")\nlighting = new_collection(\"Golden Hour Lighting\")\ncameras = new_collection(\"Hero Cameras\")\natmosphere = new_collection(\"Atmosphere\")\n\nscene.frame_set(1)\nbpy.context.view_layer.update()\n\n\ndef require_object(collection, name):\n    ob = collection.objects.get(name)\n    if ob is None:\n        raise RuntimeError(f\"Missing object {name} in {collection.name}\")\n    return ob\n\n\ndef marker_position(name):\n    marker = require_object(island[\"Markers\"], name)\n    return marker.matrix_world.translation.copy()\n\n\n# Reset each prefab's inspection offset.\nfor name, collection in prefab_sources.items():\n    root = require_object(collection, name)\n    root.location = (0, 0, 0)\n    collection.instance_offset = (0, 0, 0)\n\nbpy.context.view_layer.update()\n\n\ndef instance_prefab(name, instance_name, position, yaw=0.0, scale=1.0):\n    ob = bpy.data.objects.new(instance_name, None)\n    instances.objects.link(ob)\n    ob.instance_type = 'COLLECTION'\n    ob.instance_collection = prefab_sources[name]\n    ob.location = position\n    ob.rotation_euler.z = yaw\n    ob.scale = (scale, scale, scale)\n    ob.empty_display_type = 'PLAIN_AXES'\n    ob.empty_display_size = 0.25\n    return ob\n\n\n# ---------------------------------------------------------------------------\n# Gameplay asset placement\n# ---------------------------------------------------------------------------\n\nboat = require_object(boat_collection, \"CourierBoat\")\nspawn = marker_position(\"SPAWN_BOAT\")\nboat.location = spawn\n\n# The source .blend boat faces -Y.\nharbor_target = Vector((3.0, -13.0, 0.0))\ntoward_harbor = harbor_target - spawn\nboat.rotation_euler.z = atan2(toward_harbor.x, -toward_harbor.y)\n\nboat_spawn_location = boat.location.copy()\nboat_spawn_rotation = boat.rotation_euler.copy()\n\nfor i in range(1, 5):\n    position = marker_position(f\"BUOY_SPOT_{i}\")\n    instance_prefab(\n        \"Prop_BellBuoy\",\n        f\"Bell Buoy {i:02d}\",\n        position,\n        yaw=0.39 * i\n    )\n\nfor i in range(1, 4):\n    position = marker_position(f\"REEF_HAZARD_{i}\")\n    instance_prefab(\n        \"Prop_ReefHazard\",\n        f\"Basalt Reef {i:02d}\",\n        position,\n        yaw=0.84 * i\n    )\n\nfor i in range(1, 4):\n    position = marker_position(f\"CRATE_SPAWN_{i}\")\n    instance_prefab(\n        \"Prop_CargoCrate\",\n        f\"Floating Cargo {i:02d}\",\n        position,\n        yaw=-0.32 + i * 0.48\n    )\n\n# The crate base is 0.44 m below its prefab origin.\ndock_crate = instance_prefab(\n    \"Prop_CargoCrate\",\n    \"Dock Delivery Cargo\",\n    (3.36, -21.76, 1.46),\n    yaw=0.085\n)\n\nbpy.context.view_layer.update()\n\n\n# ---------------------------------------------------------------------------\n# World: deterministic procedural sunset gradient\n# ---------------------------------------------------------------------------\n\nworld = scene.world\nworld.name = \"Astra Harbor - Twilight Sky\"\nworld.use_nodes = True\n\ntree = world.node_tree\nnodes = tree.nodes\nlinks = tree.links\nnodes.clear()\n\ncoord = nodes.new(\"ShaderNodeTexCoord\")\ncoord.location = (-780, 40)\n\nseparate = nodes.new(\"ShaderNodeSeparateXYZ\")\nseparate.location = (-580, 40)\n\nheight = nodes.new(\"ShaderNodeMath\")\nheight.operation = 'MULTIPLY'\nheight.inputs[1].default_value = 3.3\nheight.location = (-400, 40)\n\nramp = nodes.new(\"ShaderNodeValToRGB\")\nramp.location = (-200, 25)\nramp.color_ramp.interpolation = 'EASE'\n\ncolors = ramp.color_ramp\ncolors.elements[0].position = 0.0\ncolors.elements[0].color = (1.00, 0.45, 0.205, 1.0)\ncolors.elements[1].position = 1.0\ncolors.elements[1].color = (0.024, 0.066, 0.190, 1.0)\n\nfor position, color in (\n    (0.12, (0.84, 0.35, 0.205, 1.0)),\n    (0.36, (0.385, 0.185, 0.254, 1.0)),\n    (0.68, (0.100, 0.120, 0.278, 1.0))\n):\n    element = colors.elements.new(position)\n    element.color = color\n\nbackground = nodes.new(\"ShaderNodeBackground\")\nbackground.location = (70, 35)\nbackground.inputs[\"Strength\"].default_value = 0.49\n\nworld_output = nodes.new(\"ShaderNodeOutputWorld\")\nworld_output.location = (300, 35)\n\nlinks.new(coord.outputs[\"Generated\"], separate.inputs[\"Vector\"])\nlinks.new(separate.outputs[\"Z\"], height.inputs[0])\nlinks.new(height.outputs[0], ramp.inputs[\"Fac\"])\nlinks.new(ramp.outputs[\"Color\"], background.inputs[\"Color\"])\nlinks.new(background.outputs[\"Background\"], world_output.inputs[\"Surface\"])\n\n\n# ---------------------------------------------------------------------------\n# Ocean horizon extension\n# ---------------------------------------------------------------------------\n\n# The game asset remains 120 m square. Only the render scene gets this low,\n# distant continuation so low-angle cameras cannot see the water's outer edge.\nocean_object = require_object(island[\"Ocean\"], \"Ocean_Surface\")\nocean_material = ocean_object.data.materials[0]\n\nbm = bmesh.new()\nbmesh.ops.create_grid(bm, x_segments=2, y_segments=2, size=950.0)\n\nhorizon_mesh = bpy.data.meshes.new(\"Distant Ocean Mesh\")\nbm.to_mesh(horizon_mesh)\nbm.free()\nhorizon_mesh.update()\nhorizon_mesh.materials.append(ocean_material)\n\nhorizon = bpy.data.objects.new(\"Distant Ocean Horizon\", horizon_mesh)\natmosphere.objects.link(horizon)\nhorizon.location.z = -0.095\n\n\n# ---------------------------------------------------------------------------\n# Lighting\n# ---------------------------------------------------------------------------\n\ndef aim(ob, target):\n    direction = Vector(target) - ob.location\n\n    if direction.length < 0.0001:\n        raise ValueError(f\"Invalid aiming direction for {ob.name}\")\n\n    ob.rotation_euler = direction.to_track_quat('-Z', 'Y').to_euler()\n\n\ndef make_light(name, light_type, location, color, energy,\n               size=0.25, target=None, parent=None):\n    data = bpy.data.lights.new(name, type=light_type)\n    data.color = color\n    data.energy = energy\n\n    if light_type == 'SUN':\n        data.angle = size\n    elif light_type == 'AREA':\n        data.shape = 'DISK'\n        data.size = size\n    else:\n        data.shadow_soft_size = size\n\n    ob = bpy.data.objects.new(name, data)\n    lighting.objects.link(ob)\n    ob.parent = parent\n    ob.location = location\n\n    if target is not None:\n        aim(ob, target)\n\n    return ob\n\n\nsun = make_light(\n    \"Sun - late amber\",\n    'SUN',\n    (-35, -27, 24),\n    (1.0, 0.625, 0.345),\n    2.35,\n    size=radians(6.0),\n    target=(0, 0, 2)\n)\n\nmake_light(\n    \"Maritime sky fill\",\n    'AREA',\n    (13, -12, 25),\n    (0.39, 0.65, 1.0),\n    5200,\n    size=22,\n    target=(0, -3, 2)\n)\n\nmake_light(\n    \"Harbor warm bounce\",\n    'AREA',\n    (-10, -26, 12),\n    (1.0, 0.55, 0.32),\n    1550,\n    size=13,\n    target=(0, -8, 3)\n)\n\nmake_light(\n    \"Island cool rim\",\n    'AREA',\n    (8, 17, 20),\n    (0.36, 0.57, 1.0),\n    3800,\n    size=18,\n    target=(0, 3, 6)\n)\n\nbeacon_center = marker_position(\"BEACON_LIGHT\")\n\nfor i, offset in enumerate((\n    (-0.72, -0.67, 0.05),\n    (0.74, -0.62, 0.12)\n)):\n    make_light(\n        f\"Lantern room glow {i + 1}\",\n        'POINT',\n        beacon_center + Vector(offset),\n        (1.0, 0.57, 0.215),\n        185,\n        size=0.40\n    )\n\n# Point lights are placed just outside their glowing meshes, rather than\n# inside opaque emissive geometry that would trap the light.\nfor ob in island[\"Cottages\"].objects:\n    if ob.name.startswith(\"Hearth_\"):\n        make_light(\n            ob.name + \" spill\",\n            'POINT',\n            ob.matrix_world.translation.copy(),\n            (1.0, 0.435, 0.155),\n            44,\n            size=0.55\n        )\n\nfor ob in island[\"Pier\"].objects:\n    if ob.name.startswith(\"WharfGlow_\"):\n        make_light(\n            ob.name + \" spill\",\n            'POINT',\n            ob.matrix_world.translation.copy(),\n            (1.0, 0.49, 0.18),\n            52,\n            size=0.30\n        )\n\nbow_socket = require_object(boat_collection, \"BowSocket\")\n\nmake_light(\n    \"Courier bow lantern spill\",\n    'POINT',\n    (0, 0, 0),\n    (1.0, 0.55, 0.21),\n    20,\n    size=0.16,\n    parent=bow_socket\n)\n\nmake_light(\n    \"Dock cargo seal glow\",\n    'POINT',\n    (3.36, -21.76, 2.31),\n    (1.0, 0.40, 0.075),\n    22,\n    size=0.19\n)\n\nfor i in range(1, 5):\n    location = marker_position(f\"BUOY_SPOT_{i}\") + Vector((0, 0, 2.79))\n    make_light(\n        f\"Buoy beacon spill {i}\",\n        'POINT',\n        location,\n        (1.0, 0.20, 0.085),\n        13,\n        size=0.22\n    )\n\n\n# ---------------------------------------------------------------------------\n# Lighthouse spotlight and luminous shaft\n# ---------------------------------------------------------------------------\n\nbeam_target = Vector((14.5, -26.0, 6.70))\nbeam_direction = (beam_target - beacon_center).normalized()\nbeam_origin = beacon_center + beam_direction * 1.48\nbeam_length = (beam_target - beam_origin).length\n\nspot = make_light(\n    \"Lighthouse searchlight\",\n    'SPOT',\n    beam_origin,\n    (1.0, 0.70, 0.34),\n    21500,\n    size=0.19,\n    target=beam_target\n)\n\nspot.data.spot_size = radians(12.0)\nspot.data.spot_blend = 0.68\n\n\ndef make_beam_material():\n    mat = bpy.data.materials.new(\"Beacon - atmospheric light shaft\")\n    mat.use_nodes = True\n\n    tree = mat.node_tree\n    nodes = tree.nodes\n    links = tree.links\n    nodes.clear()\n\n    coord = nodes.new(\"ShaderNodeTexCoord\")\n    coord.location = (-780, 100)\n\n    separate = nodes.new(\"ShaderNodeSeparateXYZ\")\n    separate.location = (-590, 100)\n\n    fade = nodes.new(\"ShaderNodeValToRGB\")\n    fade.location = (-380, 110)\n    fade.color_ramp.interpolation = 'EASE'\n    fade.color_ramp.elements[0].position = 0.0\n    fade.color_ramp.elements[0].color = (0.145, 0.145, 0.145, 1.0)\n    fade.color_ramp.elements[1].position = 1.0\n    fade.color_ramp.elements[1].color = (0.0, 0.0, 0.0, 1.0)\n\n    middle = fade.color_ramp.elements.new(0.53)\n    middle.color = (0.046, 0.046, 0.046, 1.0)\n\n    emission = nodes.new(\"ShaderNodeEmission\")\n    emission.location = (-100, 110)\n    emission.inputs[\"Color\"].default_value = (1.0, 0.58, 0.22, 1.0)\n\n    transparent = nodes.new(\"ShaderNodeBsdfTransparent\")\n    transparent.location = (-100, -90)\n\n    add = nodes.new(\"ShaderNodeAddShader\")\n    add.location = (130, 35)\n\n    output = nodes.new(\"ShaderNodeOutputMaterial\")\n    output.location = (355, 35)\n\n    links.new(coord.outputs[\"Generated\"], separate.inputs[\"Vector\"])\n    links.new(separate.outputs[\"Z\"], fade.inputs[\"Fac\"])\n    links.new(fade.outputs[\"Color\"], emission.inputs[\"Strength\"])\n    links.new(transparent.outputs[0], add.inputs[0])\n    links.new(emission.outputs[0], add.inputs[1])\n    links.new(add.outputs[0], output.inputs[\"Surface\"])\n\n    return mat\n\n\ndef create_light_shaft():\n    bm = bmesh.new()\n    segments = 48\n    near_ring = []\n    far_ring = []\n\n    for i in range(segments):\n        a = tau * i / segments\n\n        near_ring.append(\n            bm.verts.new((0.235 * cos(a), 0.235 * sin(a), 0.0))\n        )\n\n        end_radius = beam_length * 0.085\n\n        far_ring.append(\n            bm.verts.new((\n                end_radius * cos(a),\n                end_radius * sin(a),\n                beam_length\n            ))\n        )\n\n    for i in range(segments):\n        j = (i + 1) % segments\n        face = bm.faces.new((\n            near_ring[i], near_ring[j], far_ring[j], far_ring[i]\n        ))\n        face.smooth = True\n\n    mesh = bpy.data.meshes.new(\"Light Shaft Mesh\")\n    bm.normal_update()\n    bm.to_mesh(mesh)\n    bm.free()\n    mesh.update()\n    mesh.materials.append(make_beam_material())\n\n    ob = bpy.data.objects.new(\"Lighthouse - visible atmospheric beam\", mesh)\n    atmosphere.objects.link(ob)\n    ob.location = beam_origin\n    ob.rotation_euler = beam_direction.to_track_quat('Z', 'Y').to_euler()\n\n    if hasattr(ob, \"visible_shadow\"):\n        ob.visible_shadow = False\n    if hasattr(ob, \"visible_diffuse\"):\n        ob.visible_diffuse = False\n\n    return ob\n\n\ncreate_light_shaft()\n\n\n# ---------------------------------------------------------------------------\n# Cameras\n# ---------------------------------------------------------------------------\n\ndef camera(name, location, target, lens=35.0, ortho_scale=None):\n    data = bpy.data.cameras.new(name)\n    data.sensor_fit = 'HORIZONTAL'\n    data.sensor_width = 36.0\n    data.lens = lens\n    data.clip_start = 0.045\n    data.clip_end = 2200.0\n\n    if ortho_scale is not None:\n        data.type = 'ORTHO'\n        data.ortho_scale = ortho_scale\n\n    ob = bpy.data.objects.new(name, data)\n    cameras.objects.link(ob)\n    ob.location = location\n    aim(ob, target)\n\n    ob[\"target_x\"] = target[0]\n    ob[\"target_y\"] = target[1]\n    ob[\"target_z\"] = target[2]\n\n    return ob\n\n\n# Elevated southwest establishing view. This includes the complete spire\n# and the spawned boat without putting the camera behind the high cliff.\nhero_camera = camera(\n    \"CAM_Hero_Harbor\",\n    (-24.0, -54.0, 15.5),\n    (0.0, -3.0, 6.10),\n    lens=35.0\n)\n\n# Near-waterline camera. The boat uses a temporary moored pose for this shot.\nclose_camera = camera(\n    \"CAM_Boat_Closeup\",\n    (3.55, -27.88, 0.73),\n    (1.80, -24.0, 1.40),\n    lens=22.6\n)\n\n# Broad orthographic tactical view, with sufficient vertical space for\n# the northern reef and southern spawn.\noverview_camera = camera(\n    \"CAM_Harbor_Overview\",\n    (21.0, -49.0, 94.0),\n    (0.0, -2.0, 0.0),\n    lens=45.0,\n    ortho_scale=88.0\n)\n\norbit_camera = camera(\n    \"CAM_Turntable\",\n    (0.0, -60.0, 16.5),\n    (0.0, 0.0, 5.4),\n    lens=34.0\n)\n\nscene.camera = hero_camera\nscene.frame_set(1)\nbpy.context.view_layer.update()\n\n\n# ---------------------------------------------------------------------------\n# Scene validation\n# ---------------------------------------------------------------------------\n\nrequired_markers = [\n    \"SPAWN_BOAT\", \"DOCK_DELIVERY\", \"BEACON_LIGHT\",\n    \"BUOY_SPOT_1\", \"BUOY_SPOT_2\", \"BUOY_SPOT_3\", \"BUOY_SPOT_4\",\n    \"REEF_HAZARD_1\", \"REEF_HAZARD_2\", \"REEF_HAZARD_3\",\n    \"CRATE_SPAWN_1\", \"CRATE_SPAWN_2\", \"CRATE_SPAWN_3\"\n]\n\nfor name in required_markers:\n    p = marker_position(name)\n    if name != \"BEACON_LIGHT\" and abs(p.z) > 0.0001:\n        raise RuntimeError(f\"Water marker {name} is not at Z=0: {p}\")\n\nif abs(boat.location.z) > 0.0001:\n    raise RuntimeError(\"Boat root is not on the waterline\")\n\nfor cam in (hero_camera, close_camera, overview_camera, orbit_camera):\n    if cam.location.z <= 0.1:\n        raise RuntimeError(f\"Camera is below the waterline: {cam.name}\")\n\n\n# ---------------------------------------------------------------------------\n# Save assembled scene\n# ---------------------------------------------------------------------------\n\nscene.render.filepath = str(RENDERS / \"hero_harbor.png\")\nscene[\"astra_mode\"] = args.mode\nscene[\"astra_gpu_backend\"] = gpu_backend\nscene[\"astra_waterline\"] = 0.0\n\nhero_blend = BLEND / \"hero_scene.blend\"\nbpy.ops.wm.save_as_mainfile(filepath=str(hero_blend))\nprint(f\"Saved assembled hero scene: {hero_blend}\")\n\n\n# ---------------------------------------------------------------------------\n# Rendering\n# ---------------------------------------------------------------------------\n\ndef render_image(camera_ob, path, width, height, samples):\n    scene.camera = camera_ob\n    scene.render.resolution_x = width\n    scene.render.resolution_y = height\n    scene.render.resolution_percentage = 100\n    scene.cycles.samples = samples\n\n    scene.cycles.adaptive_threshold = 0.025 if samples >= 64 else 0.042\n    scene.render.filepath = str(path)\n\n    bpy.context.view_layer.update()\n\n    print(\n        f\"Rendering {path.name}: {width}x{height}, \"\n        f\"{samples} samples, device={scene.cycles.device}\"\n    )\n\n    try:\n        result = bpy.ops.render.render(write_still=True)\n\n    except RuntimeError as exc:\n        # Driver initialization can fail even after a successful device scan.\n        if scene.cycles.device != 'GPU':\n            raise\n\n        print(f\"GPU render failed, retrying on CPU: {exc}\")\n        scene.cycles.device = 'CPU'\n        result = bpy.ops.render.render(write_still=True)\n\n    if 'FINISHED' not in result or not path.is_file():\n        raise RuntimeError(f\"Render failed: {path}\")\n\n    print(f\"Completed {path}\")\n\n\ndef restore_boat():\n    boat.location = boat_spawn_location\n    boat.rotation_euler = boat_spawn_rotation\n    bpy.context.view_layer.update()\n\n\nif args.mode in (\"all\", \"stills\"):\n    scene.frame_set(1)\n    restore_boat()\n\n    render_image(\n        hero_camera,\n        RENDERS / \"hero_harbor.png\",\n        1600, 900, 64\n    )\n\n    # A crosswise mooring pose presents the detailed starboard side.\n    # The nearest hull edge remains clear of the pier head at Y=-22.4.\n    try:\n        boat.location = (1.35, -23.88, 0.0)\n        boat.rotation_euler = (0.0, 0.0, pi / 2)\n        bpy.context.view_layer.update()\n\n        render_image(\n            close_camera,\n            RENDERS / \"boat_closeup.png\",\n            1600, 900, 64\n        )\n    finally:\n        restore_boat()\n\n    render_image(\n        overview_camera,\n        RENDERS / \"harbor_overview.png\",\n        1600, 900, 64\n    )\n\n\nif args.mode in (\"all\", \"turntable\"):\n    restore_boat()\n\n    orbit_radius = 60.0\n    orbit_height = 16.5\n    orbit_target = Vector((0.0, 0.0, 5.4))\n\n    # Uniform angular steps; frame 24 does not duplicate frame 1.\n    # Hold animation at frame 1 to preserve a consistent lighting rig.\n    scene.frame_set(1)\n\n    for i in range(24):\n        angle = -pi / 2 - 0.42 + tau * i / 24\n\n        orbit_camera.location = (\n            orbit_radius * cos(angle),\n            orbit_radius * sin(angle),\n            orbit_height\n        )\n\n        aim(orbit_camera, orbit_target)\n\n        render_image(\n            orbit_camera,\n            TURNTABLE / f\"frame_{i + 1:04d}.png\",\n            960, 540, 32\n        )\n\n\n# Leave the in-memory scene in its default establishing-shot state.\nrestore_boat()\nscene.frame_set(1)\nscene.camera = hero_camera\nscene.render.resolution_x = 1600\nscene.render.resolution_y = 900\nscene.cycles.samples = 64\nscene.render.filepath = str(RENDERS / \"hero_harbor.png\")\n\nprint(\"Astra Harbor render job complete.\")\nprint(f\"Mode: {args.mode}\")\nprint(f\"Output directory: {RENDERS}\")\n```\n=== END FILE ==="
+        }
+      ],
+      "phase": "final_answer",
+      "role": "assistant"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+    "context": "all_turns",
+    "effort": null,
+    "experimental": {
+      "persistent": {
+        "deadline": "2026-12-27T11:41:33Z"
+      }
+    },
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  },
+  "tools": [
+    {
+      "type": "clock"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 336216,
+    "input_tokens_details": {
+      "cache_write_tokens": 19963,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 19963
+      },
+      "cached_tokens": 315059
+    },
+    "output_tokens": 51822,
+    "output_tokens_details": {
+      "reasoning_tokens": 14985
+    },
+    "total_tokens": 388038
+  },
+  "user": null,
+  "metadata": {}
+}
